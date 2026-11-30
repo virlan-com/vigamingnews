@@ -1,15 +1,979 @@
 {
-  "last_updated": "2026-11-30T01:20:05Z",
+  "last_updated": "2026-11-30T10:16:56Z",
   "data": {
-    "top_stories": [],
-    "viral": [],
-    "updates": [],
-    "errors": [],
-    "guides": [],
-    "assets": [],
-    "browser": [],
-    "streamers": [],
-    "mobile": [],
-    "all": []
+    "top_stories": [
+      {
+        "title": "Plug and Play urges Cyprus gaming startups to apply for second cohort - Cyprus Mail",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS0JIWV9zQ01HQ0k4VFpTZDB6OTI3eHY2bmliUlladFUwQXJ3ZGZrVF9NcFNEd2FtTnpmal9XTnMtbUhqdmNGVHIzTUNmckJKVXdmeXREZ3FuZWlyMlltalAxM1A0LVFNODJNemQxeGpuNU1oMHFIdEJSTE1Qb01TUnVMWFF0cS13YmNfb1BLcWhUWUZxTmVlWGlqX2t4Q3BPUVVsZFpHWQ?oc=5",
+        "source": "Cyprus Mail",
+        "timestamp": 1796032851
+      },
+      {
+        "title": "Mindway AI joins Betting and Gaming Council - InterGame Online",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYk1VNHd5YTlORERBZEZacGUwU2tlMVEyQURwZWp6dVNHVGJSSTVubHVRdVM2c0tFQ21QLVFORGVNVlBOZDhPQk9GVndUYVZCMERVZ2h0aXdBZjVCVW9mTDdmZEVlRmlTaHdFVlVRS1loMnJpMFltVUdpT1lZZHY1YXJKYm1WUFR0Z0tqaG9acGRzdw?oc=5",
+        "source": "InterGame Online",
+        "timestamp": 1796028369
+      },
+      {
+        "title": "Roblox South Asia MD Sunil Rao moves on - Exchange4Media",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc04xTWstd0hKX1JiTGc5cGp3cWt0dUdSdi1RVkdXbG1Gdno0bktUYWp3dVNJVWhDRXMtdmRJb2h4TUVTMkdGYnN0bWY3STdyN1FNZkhBMHRKcVJxRkhXdThySUxLQ3Y4ZktnaEFtYU16V0J1d3dtTy1tT0pxVWdsVmlxTHZIMmJoeWFXdi1XVlBDaTVSWjdORkJyTDBPT1ljOGhpTHZn?oc=5",
+        "source": "Exchange4Media",
+        "timestamp": 1796016558
+      },
+      {
+        "title": "GDC Report: Game Industry Layoffs Rise as AI Adoption, Co-Development and Switch 2 Interest Grow - MediaNews4U",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM2UzMGFpelU1TnF2Qzl2ZEwyRVI2aWhhNkIyM0pWQWNBQTdkRTY5UUZ5TmhUSXBZU25LNzF2Wl9IbU4wNjhIY2luSnlSWGZ0VHFiS3FVZ0JkUXRWNEd1cVFQVS1oS2dXUl94NVg5NTFqUXlBMGhBY2FGSDhNQVhJU01TdE9ZV0QxZUJKVW12cFhFZXV6RlZlSWp4RWs2X1JoMXVqTjg4QVFPcFV1dVlTVnBlbjM0ZXV5NDNOQ0MwOHA?oc=5",
+        "source": "MediaNews4U",
+        "timestamp": 1796016132
+      },
+      {
+        "title": "Todd Howard entered the gaming industry thanks to a girlfriend and a sports simulator - iXBT.games",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORHFyXzNvRlRGaERINUpVX002OTZOVGlGSDJ3ZWNZX2o2c3hZSlpsX0llQ3k1a1JPaFBlZzkzckFmNGt1azA5TndLLXF4WGNwN1lUaE05NkZTUzNBYkR0ZUFBYXZFeEs5UzBLWGNtTk84ZGcxWmRzbmhZMmFkcFJDc1pqczlGNUVvVW96TVdQTW5LUDl3LXMxamxqTDdwdUxGaGJwUHg3UHNGSDFDeTBLZUFySkRkTTlzdDVRcnVsTHV5eENfcWI1YzljONIBywFBVV95cUxORHFyXzNvRlRGaERINUpVX002OTZOVGlGSDJ3ZWNZX2o2c3hZSlpsX0llQ3k1a1JPaFBlZzkzckFmNGt1azA5TndLLXF4WGNwN1lUaE05NkZTUzNBYkR0ZUFBYXZFeEs5UzBLWGNtTk84ZGcxWmRzbmhZMmFkcFJDc1pqczlGNUVvVW96TVdQTW5LUDl3LXMxamxqTDdwdUxGaGJwUHg3UHNGSDFDeTBLZUFySkRkTTlzdDVRcnVsTHV5eENfcWI1YzljOA?oc=5",
+        "source": "iXBT.games",
+        "timestamp": 1796006460
+      },
+      {
+        "title": "AGF Main Sponsor Instead of G-Star... A New Game Show Marketing Playbook - 아시아경제",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pTDl1dFVHbE5teXpBRU5EMGtvRWs0MVc0SWkteTJzZnRnUDh4VTdPTEhuSkZ0NE96UTk1dnVGUEd1MmhPM25PTkg4UTlKQ0VvVFpHTVgwVXFVRDZyZEFwNGptdzMxdmky?oc=5",
+        "source": "아시아경제",
+        "timestamp": 1796004658
+      },
+      {
+        "title": "Today marks the end of video game coverage on Metro - Metro.co.uk",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX1dYSUJUeHVyTHduX0UydkZLc2hnZENoSk92bmdOWE5MRjRTcXl5VlZUQk95VlVpRThwX0JEUkt0Z3ZfOHQ5dlJTLTh4QkpibmFiMy10OV9HaWt2WXZYeXlEbGtDZHAxZVZPeVBvQ0xtdW55YVp3TzUwMS0xT0d4NGxteHdNUUNvamfSAY8BQVVfeXFMUElQb2VncllfVlI3Z1M0UFAwbi1kQVBYQlc2TzlvXzhpQ2hlN09WOTlfSDVmaWd5b3NSX1ZPcHByRmJGdm9VNi1hQ2tQbFBvZlU4ZXlLMXdNV0N0UnkzWHlzMnpqd2hMY2ZfdnUwWFF5dXRpMXlaN1BIenRwdHU0NG9GWTFVSHZYSTJ1cWk2cEU?oc=5",
+        "source": "Metro.co.uk",
+        "timestamp": 1796000400
+      },
+      {
+        "title": "GTA VI First-Day Sales Hit $3.79 Billion, Outpacing Any Movie's Lifetime Box Office - News and Statistics - IndexBox",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWmtjaWZaMy1STG9QUk9ibl9nNXpmQjN2ZUVGRWdLcEE3NUM5V2ZqNWhIMnVuX2s1eHdNT0Fwb3BBR2tIY1ZYRUE1V0RKaDZLUy00X09pNHcyM2xlQThWTTJkSjdLNThKeHRCdHN0T05lS1BSM2k5RzMzQUF1SGFiVVhOUUExRTBremJLR2FEZUZjWUl4N0ZLcWVJZmd0Nkp6ck05M0MwZmY?oc=5",
+        "source": "IndexBox",
+        "timestamp": 1795992059
+      },
+      {
+        "title": "GTA VI's $3.79 billion debut signals a stunning shift in America's entertainment industry - Fox Business",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc3h3NF9NV2JiQ0t6Q3dVbnJDOU1oOG55eHAteHFCcXpQZlU5dThzY0JnNm1OMF9qT2g3MXFLNzVFRFNXczlfZGZUTUlraVZCOHJ3ZkZ6OW9XTkVCTS1fVEJhdWlUal9sNkRlc0xCclZJT29CcDNfSmZqV2JJTWVaNlJnSXBGeXFLRnBOUjJFQWdhMVlrekNOcjNmTl84cENrVm1LLVZwV1NiTWVtZ2o5VnZlazI5Z9IBuwFBVV95cUxQbHRhUkhiQ01uNVlKMjlEelA3RDRTOFRiTjctZTJBRDAtUjNnM3MyakR0bDg3bEswekFRTmtfWEVoWnNkMlJUU21xTzE3d1dUVDQzTDVXODRFTWJYRVdiMHRJMVdxOGFnaGdSZmFSREo1clctZ19SenpUYTdnNG1ucHo1RGhZSTZ0NDd6engtNU5VWUpBOWlkZlpQSnUxa0syQkhnR0hRazItSTFSbUduT0ZzcmRfTnpheVhn?oc=5",
+        "source": "Fox Business",
+        "timestamp": 1795990980
+      },
+      {
+        "title": "Nexon and NCSoft pursue efficiency as creativity concerns grow - Chosunbiz",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tWlVNME04d3BtdFRrTnNXdlp4aEsxQ09xVUhvdnYxMmJ3Ynh3TVZjeDItZjZtV2dxaHpGRUdMWGxrZmpLcmV2QWtsTEJtUjJXVEJxNWtURkhfSmNnQWpLX2h0bzh5UWo0T0J0MEJGVXdDSnE5VVl6bzh30gGOAUFVX3lxTE5HY0Y5amNnS28zaDJXeFJSTjZqVlpRQVdvZHZvd3hGYnZyaGlWa2w3YjlPa3l2UmQ5blUxQ0YzYWpVWWRheUpPdUJDWkluTWdYMk9xWVRGTGJiYV84ejl4VmNvRlR4eDJCZk9NS2pQLXctaF9sOWFDazJvYkN2Yi0wall0dmNWekVwWk1OcWc?oc=5",
+        "source": "Chosunbiz",
+        "timestamp": 1795986000
+      },
+      {
+        "title": "Following GTA 6 Success, Rockstar Games’ Next Title Could Arrive in 2030 as a Sequel to a Cult Classic - LevelUp",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM0U1MWpWR3BzbHVubG0xSDE0M0FTdHdFc1FLRmZWTEYzeVpXak8tTDJ6UW1kd0h2ZmZTa0RkamJXU1dfTVZuZjNaR1ppSXNucU1nV2VTemtvek9sejlyS0VQc3YwOGpXSUxTbkhfbUd3b0hfSFNuQkVQbW9rMi1vLXBySXlGWTJ4QXVreVV1cHpnNWk1aEFHd05jTWVfUUhjQ2RTUkZURXRWQzJKcVNidjQ4VEdoR0dhTGc2b2N5OHVQSi0yQldhTUI4RnZEdw?oc=5",
+        "source": "LevelUp",
+        "timestamp": 1795975200
+      },
+      {
+        "title": "Prokop Jirsa, lead designer on Kingdom Come: Deliverance 2, talks us through the games on his PC and reveals the MMO that had a surprising influence on Warhorse's RPG: 'I really hate filler content with a passion'. - PC Gamer",
+        "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQVWhINVcxckNvd25IOHh5cWhyVHU3cElrejBsQnJMd0hzbHFFbXdyV0xhemxVdVlBeFMtb0xocURheVB2aHhGQVJUOUtRcFRBLWdjNVZfZzhxNUdhSjNhV0Zhc2o0a290dnhPbHVKNU5YTG5DSnRib3FkZ0MyNFZ3VFZ2Tm9FOTY4RnJyallIVmRTcUtteFRuV1IwWml1QUtqejNSbmQwcUtlUnc2RVV3SFdIY2pHaWtPT2FYSDFNMFkzYlc5M2VvVy1DbHVGNHg4VWZmT3NwOGdSTnZmTU5zd2NHZWpWX3otbzV5QVdpWGpCZlhQTGZyZHkycUJKclZNSFVIRTZKcloxYWNXb0tHcmM2MDdhRFJVRktMMVBMaVZpNGQyQmlKcV9qX3B2LXc5YVZzblJlQ0tJR2JiajExc0xvSjVuc21rXzEzQVJrZ05PMDgyLUhnX2ZSclJnckN4YWVDai1B?oc=5",
+        "source": "PC Gamer",
+        "timestamp": 1795971600
+      },
+      {
+        "title": "Gaming Demographics: Who Actually Plays Video Games - Shane the Gamer",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EdWM4cUxuYndidXF2YUNHY0pTRjJNaEpjUWJ2b2dYdDFNN2JKamt3Mnl4LUU4UUVFa3BORjNuRUE3ZERQOGM5UkJkZkVsR1VSaWsxMEhOR0c0cjVRR3pWSU5lM1BJTllMa2lF?oc=5",
+        "source": "Shane the Gamer",
+        "timestamp": 1795970226
+      },
+      {
+        "title": "Rockstar Games' failure to combat GTA 6 ports may force Sony to release God of War Laufey on PC. - GameGPU",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZHJtS3ltTU5HU0RHTTB2WVNJcVBVaEROWEhyUl9qYTlCSmVSZlRtSzJXXzlPR1NlV2NFUmNFb1hpUWoyY2IzUUtUNGE4ck5pVjBzZ0UwdS1UQ1lwd0NmSWUzbjB3VXI4NGwwVEFwVkxDT2ZLS2dPNTZWMk9oLUVUai1nYXllWUlPUDZSMUJ2ZUdiRkllNTI4bHZYUERUbUt6ekF6YjZOX1BfbHZTTHJQa1duMkxEUGN3YUUtTDJhS2x6U0VzWk5OVXhrS211RzNTbGpaM0IxQXFTdw?oc=5",
+        "source": "GameGPU",
+        "timestamp": 1795958504
+      },
+      {
+        "title": "Gaming industry counting on 2027 recovery - BusinessWorld Online",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeEdkTk43aW02OWtkSGpxLXQ1Um5xQ0dZeDNlR1gxZXJna1VuR3R5TTBRbGJKUlR0aFVSd2w1UjRSYWJteWdNeTVHMC1Bay16X1ByaXJTTXBmY1BXb1FSUmtXekIxc2pPY2pSZS1Nc2RXQTNwVFhadDdVdWFiajV3ZHJVVmZUNm5EUGRSQWFXbXh2U3pLVXBqWg?oc=5",
+        "source": "BusinessWorld Online",
+        "timestamp": 1795956832
+      }
+    ],
+    "viral": [
+      {
+        "title": "'Larper' is the internet's new favorite insult. Here's what it means. - Mashable",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vX19leWEzeXhiTjhNTDVyUExlaU95NDlSajNySVpRTkJLUUxzM2VWaWJ6bVhVX2JjTHkyZzNzbEdYUzdXZFJIRHRFSDRpZjBVNl9HLTVYX3dYODFhU3lFWkZNaUJuRGVpUzFDMmIxSVJVTV94?oc=5",
+        "source": "Mashable",
+        "timestamp": 1796025600
+      },
+      {
+        "title": "GTA 6 Gets An Indian Rival? Plans For Ramayana-Based Video Game Go Viral, Producer Reveals Big Vision - News18",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ09QNTd1Q1c4VXVBUFhKVWRwZzBxWmFRTDNDaVVsQUkxZWlQd1ZLMWRnUVlQRlMtV2hoSnladEs5MmdBSjV2dl84dy1xVDhrcS1WZHJZOGw0Wmxfb3R1VDFIMVBZa0VDR3B6RDVTQVZYLUlYWFVSTmpnd2xOejZDMXB6c0k5TmdLY1V6WEp5VGhwUUktVEJQNUF2NkxMMVRmVlE0VmQyRm4tZDhxcVY2UGJqY0FKNjdGaGNhc0hqTDZCU09JWW51VTNlRUZVcjItaEluQ0V2VVNBWkZ6ckRYddIB5gFBVV95cUxQWVlCWGRRbDBINUloZHlmaUFUeTJVM2hsS2RUNm4zLS1IYktkU0pLem4zN3NOMEhUeTNCNi1NaUxpLXJObHl4UzBoU0EyZlZHMjREdVBSRnA4aEdOVTc0X3FPVnQ0ZnhHczdFWVZRd0hXQ3JjQk9rZWc2NWg1c1JyVzBaUDNmYmt0TlRlSTBpQkppUXNuZmZZRWt6QzloMDBvcTVWUk9lNERuSFFQQ1FLMHIzZUxsQ1daOXRBbWlnNU55MlNlVWxpckV2MjlrbUpIcU1odkI1c3l5UG52UllBS0N0VkRHUQ?oc=5",
+        "source": "News18",
+        "timestamp": 1796021679
+      },
+      {
+        "title": "GTA VI soundtrack tops Billboard 200, becomes first video game album to reach No. 1 - Storyboard18",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUWtHXzUyRDhpcjhfbmRqbElWSWhfckpfR3NtNFlrOUpIWWRDaEZZdi1JdzR5c2h2a3NtRTdZSWJ4MkNhZHhCbjJCWDZsZ0xodXpRWm03bGlSVm5nLW9URTlNaXpKLUgybXBTOHg0RVVqNWcyOFBsUUF4Smthc3d2OE5kTUxrTnVSelVyamhMeElFRDB0TUs0XzJiSzM5ak5qN2ZlREZLczFZNi1INVd6bTA5UElkalg0aTM0MHFab2Z5MGNGZk01TnNfMG9DZ9IB0wFBVV95cUxNSUh0c2FpNkRKMTRZak5MRVlOWEV5bVJ6R0sybHIyTmpGODNQNGh4akVWSjhQYVI4NnB6NjR1dVNIUmd4aXFkUHdudkVkVU1vNEg0eF9DOW9fVEZKM1dSMVd6M0NhZWVHeWhrS0xidnNOcjNVOWQyQnNCVm41VTh6Zmh2UFRrN1p1c2hlUVBVcDd4MXdJamVxbXB1NnRCdjJmUENaWGdlVEVmVWIzQU44Rmd0NnZfQU94RnpMd2lDM3JYTDVPdDRUMVp2UTVscjlxZFNR?oc=5",
+        "source": "Storyboard18",
+        "timestamp": 1796021162
+      },
+      {
+        "title": "TikTok celebrates gamers at awards event - Social Media Today",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcC1HWTFsSnQ0NnlqMjI2UG5jbHVkMll0VXVmYjJma1VNVVlvYWJyV3U0Vm9RMWpwWWRpTmZWX05OSlp0SVRXT0dsSDBNMzYzTko2anFGT1FlR3V5UWVpNlFOTnFkYU9WYktJMWVkZ3dGLWtFUm8yVkMySGJrVzNLOVBiTFZyZW9FVTFLS19oWQ?oc=5",
+        "source": "Social Media Today",
+        "timestamp": 1796019341
+      },
+      {
+        "title": "‘Best headphones ever’ slashed to 50% off - News.com.au",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYk5uZkQ3d1lhWmJyYnJZV3NuQlhHb0NNTzR3N1lHSGRGR3Nfbk00dkw5d1l6Q1d4bXVoVEJaYVB5ZGFxajExc2doelpJMENsNGpsd1VETGlHUjlJRTVLbGRDOWxDOWJvUUJzVXMtT2J1dEctVkpINHJzVG9wS0wwakdnSXRucEx2bmRuUzRWZkUyYzdUSUZ4M25tTnpnNVRUWHdSNFd4TjJnbjB0cU5neDh6V1BEVm04bHNoUjhyS0s1OTJGbDBGdFNyQVJXWVB6UUpTUVdKXzfSAd4BQVVfeXFMTjJ3enVaQWRfcnZjcGh0NmhQbTVoRGRJYnZudnM3NlRwcjJNcm53Q0w3R3VQcFdXX3FLcldjZUczVzFWMVhqQVRqeDByYWZJRzhxRERnY1V3anZBTGY4T1hoLVFQd05CSUZDTkdjR3pLVkR3anJoWU9OMVpjSXdia3FBWXRFVWxEa3lKUURQdG5femw4Y0lkWmNPY2lCRFZDSXliNGZCdnZlRzNGZVpGMVJfb0JuRTlHb25raWk4SGxkbXd0Z1A4amtoZlBZTlJDb2JpVlBITXZPS3NTc2Vn?oc=5",
+        "source": "News.com.au",
+        "timestamp": 1796015192
+      },
+      {
+        "title": "\"All Out of Answers\": Derrick Henry Left Clueless as Ravens Star's Heated Sideline Outburst Goes Viral After Texans Loss - شبكة تواصل الإخبارية",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrdWltRmxfNTh5QUhEYVlTOGFvaU9mUjVHeVN3X2EyTFJqTGZvSy13SFVMTWNlWXVHSWFtajM4bk9iRFRYdkxmQUtrTXZLV2xvaDhZ?oc=5",
+        "source": "شبكة تواصل الإخبارية",
+        "timestamp": 1796011068
+      },
+      {
+        "title": "‘Hunger Games’ fends off ‘Fockers’ sequel to keep top box office spot - The Sun Malaysia",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObUxkOGlJa082aWFZdGZUQU95WEtxNzd4Zzc3OUZ0X2xPYmhZSUtpWjFVMWJlWXV3Y1VXbFI5VFViWjVTTExBZHRJUDQyUEtPTFJKblc4OGoxN3ZMODlDZ2V5dHpPc1FxaS1DWkE1dk9ILVZMSDY1UzV5QlMxWDlRU2N1Y1lkTUlFOGlJNGR5ZUxGU3dXRUJKdnctN21CdW4wOHVmMXhIc1NyNnRw?oc=5",
+        "source": "The Sun Malaysia",
+        "timestamp": 1796010224
+      },
+      {
+        "title": "‘Hunger Games’ star joins UCLA fans on the field for USC rivalry game - AOL.com",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zZWVFV1RFNlR3R1V2TUNNUmF0MzhOaWpabm53N1NVS3M3TzJQNnpualdZM01FWTFlcGVQd2Z3R3d4SUdPSU5XQTI4MGJWajlfT05qLXU1cjQ0UVpTbmRhblpSQ0llWkRUZzlvem50Y3V5ODcxalhyVEE1bjI?oc=5",
+        "source": "AOL.com",
+        "timestamp": 1795983125
+      },
+      {
+        "title": "How communities saved the Star Wars games that publishers left behind II. - virus.hr",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFJwOWtWeF9VYllHaGV3RWFYR1VrT2J6WFExVTFxZmdkRG55OGFoTGszb2g0akRrLVVOV3ltNXVsZkRHR1BBT3NhMkxQX3VaQ3NfZy1TTGpLT3NfazQwcjR4MEVzTmkyRXJDY0ZldU9IYWM3cDJUcm9FbnJGc2VoNURPQVNORkxHbV9fV3NGcU5TUzByc2Y2N3l4bEoxdXM?oc=5",
+        "source": "virus.hr",
+        "timestamp": 1795982400
+      },
+      {
+        "title": "Who is Briel Adams-Wheatley? Content creator born without limbs goes viral over expert gameplay in GTA 6 livestreams - Indiatimes",
+        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQNXZ2aTJleVFOc3hEU2ZjdVJvYVAwbkVYZTRiaXViWVBUbEhkY2RXZ1c3dmYxbkhWME9Hc3hIcGk2dE5IRHB1aXlweXRKYVRhMF8xcktIRDJSYUlUR3psRVJvT1hNejZYbERId2J1YjlURVFPazg5THB3ZDFRU01WTnk1TlpGRlVWMWVnd1R3ZkE3ck5oXy1GVzhPVl9mVDM5d1QzMFpSUkhxR09Xd09NZ09iVzAxR3dyQkc2V1Z4OEJOM2RwU1Z1NkoyUm04alV5VXV0cm5jdVIzQ0NPRVh5QlRrZFVlSC1DQThmMko1bDJraUlicGJxV1NJYzV2OU0wZWpPek5LcUM1d9IBjwJBVV95cUxQaHhSdDZDZnVQVld3VDk5eWN5YnlMQ3poUnJRcnpxNzZwYldGbHl2TVc2S1B0R0F3YWROVXhlc1M5UUhjN212TVR4VHFUdEg1amNhaHU2Si0yN3oxT080R0FIV1I0NGpPaGdlRTRSUWtCMjJtRmEtbFRKMGNRYTU4ekpYRjJJbkowSW1lWldsc3Y4M3VuSE5hTUFna2N3LTlLMW5zTWg1cnAyZF9GNjRmZTBNcEFKS2F1VFZpSTExam54SUpPOUxhRVVJbExXWjgxSDBUR19CUzRyNVUzSFhyODhuX2I5NkU4QkZha1lXR1M4T2Fibmw1VGxtaTJaUm9CQnNENWNaMFpFamhyalRV?oc=5",
+        "source": "Indiatimes",
+        "timestamp": 1795974933
+      },
+      {
+        "title": "Former Trump aide quietly positioning himself for 'dark MAGA' 2028 bid: report - Raw Story",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqY2ZjdE5XMVRQVUUtQklYYmxxT2paUkpfOFh3Q2pXLXdNRVFRTEpUQmZwb2lkVDVFcVVKdXBKTEtRc2ZNVWcyQkdRczlPLWxWSkw1S3VoQmtpZ3FqQlMw0gFyQVVfeXFMT0Nya2dHZUczOGFYZFoxOTREWTN4ektUMC02bkpnenA5TEROMGtWQzFhd2lKLW9DanBpUDRFUHRPWnNHdFdUMTQzQUlnMkNaNHZtUXRFNEhjZV80OUtrVEExR05DN2RKSG96N2NPZ2hhMmtB?oc=5",
+        "source": "Raw Story",
+        "timestamp": 1795973700
+      },
+      {
+        "title": "TikToker User Says She Gave Her Husband a 'GTA 6 or Divorce' Ultimatum and He Chose the Game - International Business Times UK",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdExnaFJmU3FBalJLbFNRM2xFU1BCbWU2SVMxS0gtUUpLVzVPM25NS0NfdGtfVTQ0NW4zbmcyUVB4SV9pUHFxampBcHRPUGxaOTZjMExIMTBQdTFUVlVjVzZlanNyNEFVRlVob1piQmpIUVpONWU4SmczdDUzdDR0VVF0Ymo2VjJCYW1iLVduQ0k4dlk3VEJ0TVdSUHQydzdsRTZpWmtTbU1sMEFBUVFiNw?oc=5",
+        "source": "International Business Times UK",
+        "timestamp": 1795961366
+      },
+      {
+        "title": "Who are Jim Bent and Monika Ronk? Beast Games Season 2 contestant caught in viral India Lamborghini crash - Indiatimes",
+        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQR1dnSUdpMVBpTlA4cWhCa25kSWNwWUo1WGY5T2RkdmVtN19mcVBjbjNWemRtcThZY2xKODJCQkxVcndxWFNDeTlhQW5OaVhpUVRjb1dDZDdOX1ZYbkxHVWJnVGZUbVYyaHdFV1lpb2xKVkdLdmttNDdnUnBaT3ZFNTVDajJ1NnlEeVFOcW5wLW9zZWtGaFFPNkxtazRRamdJSjhXS1dyRUQwLWZvZ1lKdGhqYVZ6WHJMOGV0dFR3dGI1bFJ6UTN3S1oxTTE0RU5yaEozOEo0VWE1YlQybkNuNzUxMkdTdzZqb2pZYU55b19WOFdrVDl4czlwSHltTU1D0gGAAkFVX3lxTFBHV2dJR2kxUGlOUDhxaEJrbmRJY3BZSjVYZjlPZGR2ZW03X2ZxUGNuM1Z6ZG1xOFljbEo4MkJCTFVyd3FYU0N5OWFBbk5pWGlRVGNvV0NkN05fVlhuTEdVYmdUZlRtVjJod0VXWWlvbEpWR0t2a200N2dScFpPdkU1NUNqMnU2eUR5UU5xbnAtb3Nla0ZoUU82TG1rNFFqZ0lKOFdLV3JFRDAtZm9nWUp0aGphVnpYckw4ZXR0VHd0YjVsUnpRM3dLWjFNMTRFTnJoSjM4SjRVYTViVDJuQ243NTEyR1N3NmpvallhTnlvX1Y4V2tUOXhzOXBIeW1NTUM?oc=5",
+        "source": "Indiatimes",
+        "timestamp": 1795953739
+      }
+    ],
+    "updates": [
+      {
+        "title": "VR, AR & XR Release Dates 2026: Every Headset, Game, and Accessory Coming Out - https://vr.org/",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBQZ0xCelplVmJaNHp4Vk5tTjdPS3VLTHlwLVZYaHh0SHJCNG1GWEF4V0FhNURCMHFkZlg0QmkxeDNPei1pMXc?oc=5",
+        "source": "https://vr.org/",
+        "timestamp": 1796025794
+      },
+      {
+        "title": "GTA 6 money guide: how one bank vault run can bring in $300,000 in marked bills - TweakTown",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdjJJNlZzLWdXTkVHTjdzdEJGcjY5SkNsVW9iMnJNVjF1cmgtZzZWVXByWm5nUEV4Tk1FeEZILVl6dVNBam5QRFFmOXR6dkc1bmxYQU5uc3NaWDdYdXhXU1lfWTJwMFl0UlUyLUtYY1g4X3RqWWVzMnRqX2hpa09CQ3J3VjR5ZEhCMm5rcVh4WFVfRlJpREhfRGk1cEpibXZ3akYwb1dFRi13di1HbDhFS1pENV9NVTdfeUJmVDFrdl9yVW5hMWF1dEdSeS0?oc=5",
+        "source": "TweakTown",
+        "timestamp": 1796025731
+      },
+      {
+        "title": "GTA 6 PS5 players say an HDR and 1080p settings trick restores visuals after first patch - TweakTown",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbnMtb0poNGxEeGdJSjZVTmpNX0VHU2c5M0thc3ZZTFJ5Tm5nd09FX0NteUpDbllSX1RSTFp1TEQ4SC10Y05zRDR3b0xjUnlRV0Q4YWc1OWFrMVNYaVBWRVFkeW9HMnkyY0NPWUZYYzRnVzVUeUJGNDlELS1DZzFOWEp2c2RaTkE3eS05TGN1alhWZlBWb1NNODdEUkRqSXF6OXR3YUl6YkJHX1ZhenBBM05iOWZqX2VDMWRFWVhwNjY0c3IzdnB3R1ROdTVHZG45UkZv?oc=5",
+        "source": "TweakTown",
+        "timestamp": 1796024412
+      },
+      {
+        "title": "Automakers Are Quietly Halting Weekly OTA Updates - Motor1.com",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XNnY5aGNhNjM2ZTFRalFsQUVrSnRiSmt4bXhvSUhMYjlmS0JvOVNoNnYxOGhkc2pfSk51aF9HLXVuTnUwSGQ4VFZLZnJSNnB2UG1ZczdZTDh4Y3BuRkRETzE1U2FjUkVlZ0wzcFR5a1VqMWVrc0NVOWNVWQ?oc=5",
+        "source": "Motor1.com",
+        "timestamp": 1796022657
+      },
+      {
+        "title": "AD and TXK Delta 18 Updates Available for EBS 12.2 - Oracle Blogs",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR0ctUzhuek9TSFJVWTAxRjFvT0xuNnpTR0hhdFhBQTU1dEJFNllFMC0zSWY4MDZLS2J5a2pYTWw2SjF4dDZyT1F1X1dzY0tfT0lBUWRSdXNseHJkNlpKa3k1b2VqR1UwNFhEbGZhT2RCV2Q5Mk4yTDFIMmZzRjJfbjdOSTJZc05vWGww?oc=5",
+        "source": "Oracle Blogs",
+        "timestamp": 1796000605
+      },
+      {
+        "title": "PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPamFnTU5aSTRyZjhhT0hsWVRjaFlBZkN5QlJxckFnYWdCelNPNHo2MnNXNTV2MjhmY2I0eEtFYmJWWVlXeUxDbi10T0ZTNDgwYmlRS29NZ2YtR3ZtMDlnZE5WZ0pPOFVZaFdmWGtaVTRjQmQzanNuTXBwazZzamRtY01Nak9BRU03UEpNZDBOZ2VnRHZxX1hmeFdJaS1JM0lWQXpOeS1ZLTBxZzNzRUlyYlZHdzFYSUlWajZaXzBn?oc=5",
+        "source": "Notebookcheck",
+        "timestamp": 1795985160
+      },
+      {
+        "title": "Gray Zone Warfare Big Shake-Up Gets Release Date and Aggressive Gameplay Changes - DualShockers",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUVgxZDR0TzB3RU9aVktmRmYxdEVzS3U2VEhKNTVFYllqendJWFc3YVFXaURLY3RtZnEzejN0M3NHcm9sTlBfUHJDUFpBQzl3WmhVVjZ0Y3h2aTRpWF9WX0dzQ1lSMXhCaTVIRzVCVFdHX1FjdnlBSEVrRzBOUm9NNWhUQ042Vzh1QzF1bG5hemczUDR5Tk9aT09YU2VSUQ?oc=5",
+        "source": "DualShockers",
+        "timestamp": 1795984371
+      },
+      {
+        "title": "Version 27.0.02 - Patch Notes Article - Ubisoft",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObWtaZEZTWVRjU0FTZV9QQkpEY3hzQWNMTEtXU1pOWVVZSW9aNDNBdTBIOGcwS3lTZ1JoWjJoVGRJc0dKbHM5ZzRQdE1mZnBfYlZicExmZFJKY2FvTTAtb1ZRVi0yQVZjLWpjZHl0b2hNeE9DaFI5UFhrNTQ0RmMzN3ozdDNCazAw?oc=5",
+        "source": "Ubisoft",
+        "timestamp": 1795981145
+      },
+      {
+        "title": "Indie MMO Spotlight: Scars of Honor Hits Pause - MMORPG.com",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUE4zd0hiRmM1VnRiSkxvakhleDkzZGFpZUllYTN0LW5jN3E2eUJscVlxbUk1VjQyYWY5SWtKUjIzVmNCbm8yNXd2cWRSYVVndE4zbzdKUm9KUDBYYlNkWUlXbVlqSl9STExrdjJ5UHNCZ3Jxa1g0NmU3NjFnZUNzOVR3dkRHQlVyNDM4SXJsUHJnYXRoT3RSX1FfZzg?oc=5",
+        "source": "MMORPG.com",
+        "timestamp": 1795978800
+      },
+      {
+        "title": "Barotrauma Companion Update Expands Free Modding - AltWire",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mS2pxV3FlcEIwU09kQWRNbjdzeVNmc2xjbHRqM2hoZUdLY2luMkU5VGdRWHh0aDR3ci0wZGt0T2ZwMy1aY3pxVDlFZThLelFHSjJiS3RXaHFzUkgxTFBqaWJtTkE0V1d0WE54UQ?oc=5",
+        "source": "AltWire",
+        "timestamp": 1795977218
+      },
+      {
+        "title": "skate. is done with seasons: what changes on December 1 - GamesHub",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbEdBTnhhdVJrbDRMM3VmaTVnaE1yUXpGYk42NUxwd1pUaVVaOFVFaENLdEZra1lVUFM4a0ZHV2h0ZGdLYm4zNEZQOU9wcmNZNjk1c0xxN2xGV2g5MVNfcmJDZy1BbmtzSVFxb3pYU0VKNG4wNm9Fa244UE9TTkRXaTJ5N3lGTlE?oc=5",
+        "source": "GamesHub",
+        "timestamp": 1795968459
+      },
+      {
+        "title": "PowerWash Simulator 2 getting Barbie Pack DLC [update: delayed on Nintendo Switch 2] - Nintendo Everything",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcXl0MkR2Mk04ZmV5XzVaMnFZYWVjZzJNd3FJam1pekYwaFN5d2xlZnJXZi1PaHdwYjVQQjhzc05oOVZ2WlNmMVJ0NkpENElpMDhGTUk1aXRacERkUHp3b25HMGtzRTExLTFZSkttRUFyaC12SEpiaHoyYUdYaTRubnVaQQ?oc=5",
+        "source": "Nintendo Everything",
+        "timestamp": 1795961681
+      },
+      {
+        "title": "2026.38.6.11 Tesla Release Notes - Drive Tesla Canada",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jS3pEbXJ6WU11Z0VRM1AzdXVrVXNvckhrdFI3TWNRa2ZqTUtRV3dfQV91RURHaG1kS0FicUx5NzRnUFhSVUN4MUctRU9nWEF4UGRtNkJUYnlmYXpYVV9XU2Vtc2M0RUZhNnRBM2lRUGI?oc=5",
+        "source": "Drive Tesla Canada",
+        "timestamp": 1795957178
+      },
+      {
+        "title": "PS5 QSSR, which games have it and when it arrives - Meteora Web",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLU5PVVlMUzB2aFc3MXpRTjEyWVZVajBXbFFmcFhPM21COWdSYzV2ejEwNml6ajU5M0pQZG1uYXdsN0pyNnJsVlE3Z21RaUJfbWZKYllrWDFUVWtvNFdVSklwSmQxaXZudDFWdklYczl2cVdVNE15MVB3STM2QVVsSGp0Qnh4bHozS2xncTAxYmg1RWE1bzdtc1pjcFZpVGEtdUs5bHhtR21yeGRTQU5hUklEZmwxakxpMWc?oc=5",
+        "source": "Meteora Web",
+        "timestamp": 1795956866
+      },
+      {
+        "title": "PlayStation makes new PS5 update mandatory for GTA 6 — here’s what to do - GameLuster",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRRmRPdlZQUFdOSWZNV1RrOTNXZVJKVXh4Q0MteWhUcVgtY0pPcUk0czFTZXJudlU2OW5oVFM3Qkc2dDZha0FJdE00WFNQZVFDZ3BTWDlrcWhDMk1ibEtr?oc=5",
+        "source": "GameLuster",
+        "timestamp": 1795951223
+      }
+    ],
+    "errors": [
+      {
+        "title": "How to Fix ROB RUN Getting Player Data Stuck Error - powerupgaming.co.uk",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbjVQRnpuRDcyNkxCWWtuZDZocHR1MFRkb3p6QWptUVpEZHQ3WG16Tkd2azVscWFYWFFEcXZBTzUxcXRTTmZ0RWhHSmgzVVdacHE2TGJ4WmRRUzlOa3NSTW5aOC14Y18xNWtWWEtlSlA5aU80V0VTLXBORHV5aDJYSy0xZHo4ZVpTcFVpcGhiODZGVmRQ?oc=5",
+        "source": "powerupgaming.co.uk",
+        "timestamp": 1796032735
+      },
+      {
+        "title": "Hackers Breach RuneScape Systems, Triggering Game Shutdown and Security Token Resets - CyberSecurityNews",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zRU9ncjJVZTVtZVlTQkNCMFZIZHgzcjVXWE1LZ0NueVVOdXFMQ0JsT2hBSl9vUy0wZUM5Qzd6dl9zak9tMUlBRG84N1BuejFfWS0zcVNOWXZ5WHlNWGp3S2VR0gFnQVVfeXFMUHp6NzItSjFQVjk4ckw5Ul9ubDNZTlFIZVNlUU0tVko5WkhPZXFzMl9OcU9mZUNVUFh2R0ItYTFvdUN0Vm1ZQUhjS3NyOEswRE5XeDB4WHVZTWRUYXMweURsbkNpSy1lUQ?oc=5",
+        "source": "CyberSecurityNews",
+        "timestamp": 1796028107
+      },
+      {
+        "title": "Roblox Game Codes [November 29, 2026] - Sportskeeda",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ma0pGWGxHb0NOQkpDN0VMbVNwb0NJeDZmaHU4ZlViZDlGVGVYOHpDdlpJbnNsU0NNUTBxV2Fva2k2bTFlU0tZdEN1T0g0VVI2RVhGNzU2Y0F2QnBYak5wbktFTGhSWGxMSjkwajQ1NA?oc=5",
+        "source": "Sportskeeda",
+        "timestamp": 1796027706
+      },
+      {
+        "title": "What Happened to Ragdoll Soccer: Roblox Game Deleted? - Beebom",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNXN2bnBhSmhBQXVSSEhaczVjeGJFQUJxb0hvaExuRWZYZVBEXzRXYVIwb1dVaGdXZzVjNE1DaExxUDAxaFB4NGV5VXV1WEE2dU1Pd0p1d1U0cHg2azVUM09ENWlIVHpjUFFJY0dENFNhbUhjNV82cFFJNDlZVm5JctIBgAFBVV95cUxNNXN2bnBhSmhBQXVSSEhaczVjeGJFQUJxb0hvaExuRWZYZVBEXzRXYVIwb1dVaGdXZzVjNE1DaExxUDAxaFB4NGV5VXV1WEE2dU1Pd0p1d1U0cHg2azVUM09ENWlIVHpjUFFJY0dENFNhbUhjNV82cFFJNDlZVm5Jcg?oc=5",
+        "source": "Beebom",
+        "timestamp": 1796027040
+      },
+      {
+        "title": "Three Xbox Games Are Shutting Down Their Servers In November & December 2026 - Pure Xbox",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMXpIcUNZTEpTeTFfdmRPVi15N3hiQXZCa0Vnc3pwNDdqZkh5cW5tMUFkZmcyaTE2ZW1EVzFlVEJwUHZGTVdrVlFjb21hM0ZKMVB3LUJ4RVVIaGU5QnNvNVBFdUx6bjdXTklscWtvcnA1bXUyR3dKWTFHWDczTnZKR3E1VU5NeU1sdlpWbXc3WXJiVmpHdUVsNi16ekdmT2NJNzRDR0hOMDk0dHliTTB4cWNlMXBBYjQ?oc=5",
+        "source": "Pure Xbox",
+        "timestamp": 1796026913
+      },
+      {
+        "title": "Gigabyte Traces Restricted Nvidia Servers Reportedly In China To Malaysian Customer - Yahoo",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaTg3R2N2US1kaFlzYnBQTEN4NDJxTjFGOFdPNy1yendfbkVfT0JVc1VWd2ZFem1FOUhuSlFacmk2dzh2d1NGYV9BRDRIM2VwVXhNXy0tYXBidDN1NVNUTVVWazBvMkdzalozbXFwNHNYcXJhSjFNWVVWRjNzbkZveFpSMTRCSjQ1RWM4YndZcHgzal9x?oc=5",
+        "source": "Yahoo",
+        "timestamp": 1796026500
+      },
+      {
+        "title": "Throw Food For Baddies Codes (November 2026) - Beebom",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jLWQzaWxKYS1acVk2OFllSG5hZU9IekFUUVZVajRVTzhzMzZ5anhsQzcwbHp6T1NuOVpJZjROWmx0V0NMSzRHaDZnV09LNVVGMHkwSktUVXVLMHBPbHhsMEFR0gFiQVVfeXFMT2MtZDNpbEphLVpxWTY4WWVIbmFlT0h6QVRRVlVqNFVPOHMzNnlqeGxDNzBsenpPU245WklmNE5abHRXQ0xLNEdoNmdXT0s1VUYweTBKS1RVdUswcE9seGwwQVE?oc=5",
+        "source": "Beebom",
+        "timestamp": 1796018116
+      },
+      {
+        "title": "Jagex Confirms RuneScape Breach, Tells Players to Change Passwords - UrduPoint",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPamRuMDFwN2Zlc0gzR3NTTDhpeThOM1VmUVdHYXBVRW1IOS1vMFlZNEdfZ0QtUDlEelJqTHlqMjMyRk1KUmF4LTE0a0Q5THBDRXVrZkoxRFVVQ3BaWWwxRlkwX1pJSTNhUms0ZjhZRUJFaVBDRl82LUZTRzBydUZFUDViZTNSVmpSVVRTRGljTTdDZUpkOUhMcnFnM3BxMjZzQzdJTm9BMVI0RjFvTzBnanNrYllBVDlGdExNRzhMNjk5SE1LcnBOazdFdUI3allDckE?oc=5",
+        "source": "UrduPoint",
+        "timestamp": 1796017501
+      },
+      {
+        "title": "Free Fire Redeem Codes Today, 30 November 2026: Garena Redeem Code Activated, Claim Free MAX Codes, Rewards, Rules & How to Claim Before They Expire - The Sunday Guardian",
+        "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSVBmMEhNWE8yOG9pVGE4V3pFNEpScmpyR0FoZXlWUnNTNUEzRGs4Z0NxQ1pfSVQ0bkR1S3ppMklHbmQ2VGRWOVloYnJ6NnFqLVRNV0l5QUFPeHdpZ2xHWlFxUFI1dFV2Tl9wSEhQcnhERzhmcTF6enhoVUtBQmZoMXVtY1U4cUZ1SEo4R2huTW03Q3FYNnFVVDByN1c3eUx5NDBJMlVuU0xmNU5lTmVyNDZqZWFrY2NfY3ZYOXllaXJfbm8tRXI2Y0J1azdyQlR3dkFYU0ltR3M5VkljWUx5cXBsZy1ZQXN1T1dfS3F0TnM3ck9BY3BBVFU4SG5XckNkTC1sMzhEc09XRU5sZkktWG1BYkF6UWNa0gGeAkFVX3lxTFA2ZGswYzdLVFhZZ3JiRndRZnRuc2syb1RaQ1ZBVFhFX0ZhQXZoSUk2d0VxMHRXVEJDYWpmYkI1a1NWYlFha1RjclRLeWpXMWVXeU54T0dkQXZON3NmNHFtR21QN3pEVGtqUVlXRkRuNld3UXVzZURZRDlDemNmUkVCSTdDX1VGM1NJYUt5TWVsdGpJLUpJeElfZDdUNVJlSWFkYnRHRWt1SFZjem5vTWRHeWgtNlVZQnI2dFFFNUNGSDB1aHI5bzMtWUhzMWRWNjVpMTJoZHhBOXI1bVlkNXdfLWR2YWMwMnB2ZURWQUpvMzdsSEY3ZXljNlduZGo2UlA1MWRiTG1oR05wWDRYeGpHQ3ZMUmhVWmZ6aWRIM0E?oc=5",
+        "source": "The Sunday Guardian",
+        "timestamp": 1796014787
+      },
+      {
+        "title": "Exoprimal Is Shutting Down In 2027, And Players Will Lose Access To The Game Entirely - MMORPG.com",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObnAxTGZpRVgxQlFfc0xrcjNwVlR4UFZHbWFpM3ZKUnE4MWFWVDE4aEhKTU93MlpvM3NkQWRfcGRWNXd6by01c2ZiM2xrSlhlbmhpWGRyQU5Wc2FGakJ5ZlJzV0EwRkdQMW9QYU1UYWx1eC1TQmJzM1dhRkRMcEZyMkpUTWduUjR3NWpYQ3ZiaC1Ickl6bnNvRUNucXNQQ0NzazBxWjZmZ2pqT1NDY2d5YmFZaFg4V3FIdEgwME9VTHbSAcwBQVVfeXFMTlNEazlwZWtTRUFhcDNDWHRzVVViSEpSVTRTbkRjbGRoWDBTS1RIUEFmbVNzTTdGVzFWcFh5cTF6dWR1emc4eHJHc3lMSjJoeTJsM1ozR1NZQ3AtVVc3TzVvbk5PRlFrZjY0bWk5bmlWOGlLdUh2ejF1c3pCVms2UEdPZXRTSmYyNjBYNDBmU3lhMldsWEpXNjB5OUU0VUtQRTF2ek1LZl9hQm1lVW1rd1lOZGQ5SUwzUlNMWVo5cUZ4TzZRbG9RQXM5S0NY?oc=5",
+        "source": "MMORPG.com",
+        "timestamp": 1795986000
+      },
+      {
+        "title": "Star Sailors codes (November 2026) - Pocket Gamer",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KVmdSYlpiTHZuUFlmTVQxeTFLOS15bF9Zd28xdVN0RVBuQkFDWm1PRm9fTzk5eEljbE8wVkViRjBSbGNpeHIxSmVicVd4WjB2aDB0ckRpOVdsUzA?oc=5",
+        "source": "Pocket Gamer",
+        "timestamp": 1795981840
+      },
+      {
+        "title": "PUBG Mobile Restricted Area: Edition and Region Checks - Gizmo Times",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWlmQl83Y2FNbEt1R01jMXdpSURkWDZ1YkdVZmVMaHhxbElRVUh4TTNicGZabU83YlljM2o2U3BYU2Z4dEFaanpWNmRjbGx3YnZGdGNyc2xmNHUycWRITktUdk1xV3hNSEs3bHZDY1hUTF96V1J6azBNWmJ1V1o0REQzRWlCUFN1bmFQVEtnaw?oc=5",
+        "source": "Gizmo Times",
+        "timestamp": 1795980147
+      },
+      {
+        "title": "Lineage Piece codes November 2026 - Pocket Tactics",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kYzZkZHhxRjNiYmluUndKckozU2JnV2RxZEdZNHUzVnAxN3NaTWtUQjdhN3R6NDJkZ1R3MEdpMHhZVDg1dEFFVU4wZlBXWWNYN25qX3ZaaklfbjlLQlE?oc=5",
+        "source": "Pocket Tactics",
+        "timestamp": 1795971049
+      },
+      {
+        "title": "Duskbloods Network Test times and how to join - Nintendo Life",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUEZOOEhoYkFtNm0wMXhOU0lIZjZueEFJNEZnUWk1M05TeXBJLW1BVVFaaHBMVFpkcTZnd3VWMG1TVThILXk2eWRsN0xpNl8wSTRaOFEtc2NSVHltYTBEVHVzSGdrV28yeUdIc2ZyQkx3LXJYRU40dlRSX21rX3d0THF2X3dJZ05BRW5CSkJfQWNaaVVWZlE?oc=5",
+        "source": "Nintendo Life",
+        "timestamp": 1795970836
+      },
+      {
+        "title": "PUBG Mobile Error-Code Finder: Match the Full Message, Edition and Platform - Gizmo Times",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMEJpYU1XMlBZYTNIZnRxS1oyZU9sUHlhYUU1ekFEZ1VqWkxEU3pMYl9WVDhXbnNmN3BlbERVdmpkY0FJNElBQ0Zwc2pOd1FwcGZQR3FNR3QxeG5hX21FOVZQQjBNTHl4QWtZZEJsdEp2bkVnbmFCaDhHenhya25ZSVJWTUNETmtpZnZaeWVn?oc=5",
+        "source": "Gizmo Times",
+        "timestamp": 1795960026
+      }
+    ],
+    "guides": [
+      {
+        "title": "I’m a tech editor and these are the Nintendo Switch deals I’d shop this Cyber Monday - The Independent",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ012bVdQWjJTZTdySUNIa04yOFBmVWxKVmNXblFrNUgtRDYyWkhFellEZElxbzJPRWxUVDlPM2hMVDI4eXdRRTNwLXFHdmV2SS1LcjRnMXJGb3RPY2hydFFQSDNEYlN4aE1YbHZmbTlSYXUzZ3Y4UHhzUllHaVdqWGoyNU9tQ0VrSi1jMU1ibDl2c1VWcXFvUTI0VzZYZ05Nal9EUF9naVVnOUtiU1ZvbVlYd0luT3NQ?oc=5",
+        "source": "The Independent",
+        "timestamp": 1796029140
+      },
+      {
+        "title": "Today’s Wordle hints and answer: November 30, 2026, solution #1,990 - Tom's Guide",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yckZIaXRoYi1wdURnTWRpYkd6MUxkeGE3YThVbmY1bVhoc3dFRFVPR3hHTmpJdHN0Sm9wNHBCaVE2LVdnUnpXeFBEWGlsRTVSWmptenAyTG9YZlFIVjBORngwM1lIczNYbWZZ?oc=5",
+        "source": "Tom's Guide",
+        "timestamp": 1796026520
+      },
+      {
+        "title": "NFL 2026 schedule, weekly game projections and live scores - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM1hlYlFuSmd1T3l2ZmVkQll2QmpNZGFJdVc2RzdGWDZlYTRScEJDVHN2UFJxcjJkVS1XOWhGVWhFV1VBelNNV29SQzd6VldUNGRRRlR0eVNmREN3MWIwb0FjMkV1LXZCVEQxblQtcU5ua2U3YjFZT1RpR1ZYN2J4Q2E4MUF3WGgtUUlLUWdhMXBWN285U3g4UzV0U1hCMlVIUGF4elpvaV9EbmV0VU1MYlE0SEI?oc=5",
+        "source": "The New York Times",
+        "timestamp": 1796012696
+      },
+      {
+        "title": "All FL4K and the Last Resort DLC Items Mechanics, Licenses & Best Rolls - Borderlands 4 Guide - Mobalytics",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazdxT2Q0amVZWk9KeHphS3VBWWlUNUQ5ZkVQRXpGQzB0M1l5Z3E5dGhPTHFEd0xheWR6b2JuYzlKMXk5b3JJNnJVMldCLW5hZUlqNlkwWWpPcmNZYUxOMThDVU5hLUpKNkU3d0VTSHNKX1VRRDAwVFV6dXFwRjFUeUFReVExN0QwaG13dE9rVXJaaGM?oc=5",
+        "source": "Mobalytics",
+        "timestamp": 1796011507
+      },
+      {
+        "title": "Highlights, results from the biggest Feast Week matchups - ESPN",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQnBVTVlJaDE4T0lITEtoblJGWTZDaEdCYnliTEhWclh4MVVIakJOYkVxOEc1TU9sdTRnZXJvR2xDWVJveVd2cU5Jcm1Bd1VmNzJsalV2cEdQTlh2OVlWZWZFUVFmNEFDNEp5TWhOT3h0eXNXaU1XbUtESjBQb2Z4Y1VyRDJTMkpjeE1WVjFTdTRrMHJCYUwtckV1UHcya3Z4SWF6MzVHNUZnSkQ0dEZ1X1FuUXNKX1VxaURHWWxscw?oc=5",
+        "source": "ESPN",
+        "timestamp": 1796003340
+      },
+      {
+        "title": "The Legend of Zelda: Which Game Is the Best? - IGN",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb24yaXNTWVhPLWJMZE45YlNXYno1N3hsN3dwbWoyY1FzM0x5a1g5WDRfTVctZjBKQ1V5Y3l5Mkt3Wkd2dXE1bnUtdDk0N2dwQkM1TE45YTE3ZEJxbm5WNHRzWU1fRnI1ZlNCYnNBaVdhb1hOdzNrZ2RELWNDLVBNUl9vR3RhUQ?oc=5",
+        "source": "IGN",
+        "timestamp": 1795997963
+      },
+      {
+        "title": "Mavericks’ Morez Johnson Jr. Sends Message Before Celtics Game - Dallas Hoops Journal",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOWVsT05OaXFoVjRQeXY1Q2dRWW0tTWpidWl4aUIwZEV2dXBIUXZFcmNTRUhJUV8zenJpUTA3SWlnLUZfWFFCQ2Q0WlkyNUpHcGZ6TGxpLUpoY0dCRUxCYjB6M3MyRUNEOW4yeWlBTWNKTG9WWWw2bGMwQnVFVXNwYlJTU0hVZ3hBenpIU2l1a0M3dHdVRGhtaU5SVi0xQm1lVjgzMjZn?oc=5",
+        "source": "Dallas Hoops Journal",
+        "timestamp": 1795992233
+      },
+      {
+        "title": "NYT Pips today hints and answers — Monday, November 30 - Tom's Guide",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xMklNX0JfalU2d0VwTTRZOG9sV19wVUpQVHlpN2k5YnBiRUtGdXdEUjc4UktvZXFBNW9mM2VuNjJPM2hmd3ExczlHMXdUaEdRSG1LUWdlTlVYQ25lUzR5dlh2dXdKV0hIcWZHQlN2TEZMWEk?oc=5",
+        "source": "Tom's Guide",
+        "timestamp": 1795990210
+      },
+      {
+        "title": "BloxNG Codes (November 2026) - IGN",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pTG5PNzVnZUphVkt3Z3NHYnh0YjNjZklua3RtS2pwd1Jub1JWTHBWN3ZObzZteHg5OHNVNWh5VDVqay0xbzFBS2lPMHhXNXQ1T0N4R1VxWnliZDMxeWhNQnl3?oc=5",
+        "source": "IGN",
+        "timestamp": 1795976835
+      },
+      {
+        "title": "Volleyball: Spike Evolved! Codes (November 2026) - IGN",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOel9iZXkzSHhlYVZ5VzRYOUtGY3BDaGZVRExGMW50RGNZTkk1WXNIcEwzcmZHSHVQLURtX0RDbGR4SVg1NEc2b29hVU4wZzk3OHVBVG1rRTlZR1N1R2pyU3lQSG5RYk51dmNlTkNZTm1JUl9DV3ZoemptZTF0Uld0Y0Ffc1J6eHpnVmZLVDJXSnozUFA2?oc=5",
+        "source": "IGN",
+        "timestamp": 1795976656
+      },
+      {
+        "title": "43 Switch 1 & 2 Games You Should Check Out In Nintendo's 'Adventure Awaits' eShop Sale (US) - Nintendo Life",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPXzc2Ry0tQUM2cGtNLWlQN1lnUENIZGxSeUp3UExUVjZtY1ZWaWlrNDA2bEpwME5ZbENNaVJDQmdGWmVKZ3A3eDBENldpbUJjRzIyMmtCMHp0aExhZlRiLUE3dFFfZGlfMng4N2NVMTZEYUdVeFk5MDgwWWdHWDFoMHJZc1NnMHpnaVdON0pXTnpnbjlxR2hGdVF5ZGg2bWZvMW1NM1VnX0ppaEQxZjlIWlZHenJVXzYxMnIxX09Gb2hQZw?oc=5",
+        "source": "Nintendo Life",
+        "timestamp": 1795973368
+      },
+      {
+        "title": "Shop TODAY’s Award-Winning Toys of 2026 Are on Sale for up to 40% Off - TODAY.com",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSazZsbEV6em05T0FFOWRqSFI0cWJxam9ldzlNbVRDclBDMGdWZkZmUF9NTFEzdW85TjBJcTVVNjd6cUZMc1F1amVRaGFFNmx5SW1FRXhYaVJ2QkpyU3BlM1JaS3ZySV9IOWtobWJSeVNILTJWakllSg?oc=5",
+        "source": "TODAY.com",
+        "timestamp": 1795972642
+      },
+      {
+        "title": "BetKing Aviator: How to Play and Win the Game in Nigeria (December 2026) - ToffeeWeb",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vTWtKUnBZeDd1RzNGYVFsNGQ0SUhKWVJ1d0hBbms1T3N0ZjBEemoybHFhcjdVSmJfbTNUakhOSjR2WnRpaW5DQS1pSzc3dzdnTmk5NlRtYkU?oc=5",
+        "source": "ToffeeWeb",
+        "timestamp": 1795965844
+      },
+      {
+        "title": "Detroit Lions Week 12 rooting guide: Best outcomes for playoff odds - Pride Of Detroit",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ2FlLWYyS21PS25zUWF0dWhwSWR1ZFpVS2VKNXVFMXVzbjJaOWJta3hfM21tRGhaR2d6NFd0SkFIUWpZTzRYNVBiVzg1OUhiY3JfVUtMRUgxeFBBQndMWW0yVWRNV1ZYaklmZFhDMG5ubEhkWVZtbFZCLUJNMU1PdWRqYk9Rejg2ZTJTSGpaVFE0WGNIVFByYW1NcC1tV2ttbmpYbUhQVEJZUjFBZlhjWFZ2WGstdEhfb29PVHBTZjM2b3hQTmc?oc=5",
+        "source": "Pride Of Detroit",
+        "timestamp": 1795962600
+      },
+      {
+        "title": "12 Particularly Useful GTA 6 Tips The Game Hardly Tells You About - Pure Xbox",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR19FdnNzMWpiMmQ3cjI1bF90YzJqQ1dZZjF2WnhMMHc0cFdBdWprQzBzdWd3eEJzNjVFdUlSWW5pS0poYnZlR0VnZGl3c0V3eUxVaE9jeUZEeEhIV01IWmd5VXN5cU05WndsMFI3aHhmOWppQVRaV3o4T3JoQlhsbUF1R1E5SmlMTW1IdVlicXlhZjREbURwWEtyR1hRSXcz?oc=5",
+        "source": "Pure Xbox",
+        "timestamp": 1795961139
+      }
+    ],
+    "assets": [
+      {
+        "title": "WuWa 4.0-4.3 character roadmap leaked (Wuthering Waves) - Sportskeeda",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSmZyd2RFbzl4QnVTLUlsRlB1YjFVYV8xYzlRWlE5STdyUUl6QkFNOF9iVDM3UXJyRVF2SnBUOXhxdkJULU43NHowWnZ4SGtHQ3hjSGVBNG11X19SMDVSWlRhYTZNRWI4NHlaYmlJMTdiX2dkS25udnNGeVNtWmRFVklZZzJGRkMtWUZpdHRMajlvYUk?oc=5",
+        "source": "Sportskeeda",
+        "timestamp": 1796030220
+      },
+      {
+        "title": "Canceled EA Star Wars Game Revealed in Huge New Leak - Polygon.com",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uVG1qa2RWR29WZDRrdnRFWjR2SU5hQmptNHpjSGg5ZVcyVmM1a2ZsRzg3bDFfZWRSMlhjTzhNWnEzdW5QaW1tNGh5WksyTHI4Q1FyaHY3YU9MTzNtbUs5NDZwdGwzYk8tajBxcEUtbmRIbUsybmxr?oc=5",
+        "source": "Polygon.com",
+        "timestamp": 1795996389
+      },
+      {
+        "title": "GTA 6 Standout Vehicles: How to Find, Register, and Respawn Rare Cars - KeenGamer",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM1ZmS3NxTGYxRnJ6d0V6akVZeFpoak5ybnY2NkFJR0llazdGdlBWV1NDMmx2X2wzdE8wd3ZXWWctc29taldCSDFKUkZlbkZQWW9rbVlIUVM0YndJc2dFbjJYZldHaEMtcTV5S0FtU0tyY3g3SldyQ3dCMVhlbEZESzdFM3Z6MW1kckM2ck5Dci1ydGxxbEhEczJ3d2xTS1BtZUs1cU1jRF9ucEpnYVE?oc=5",
+        "source": "KeenGamer",
+        "timestamp": 1795954611
+      }
+    ],
+    "browser": [
+      {
+        "title": "How to Make Money Fast in GTA 6: Best Methods by Chapter - hablamosdegamers.com",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xY3c1MDdFQXhyUGRfOVRoMkpMUXRHVkc5TnAwQWRPd0V1emVJYWV1azlIY2tYZ0RpX1hrakF3bnA5RDR1NnZnVmJndFhaN0V0UDh6b25SN0V0MGtiREZQaHRHV3Yxa0FGaFExc3lVTDRkcHJP?oc=5",
+        "source": "hablamosdegamers.com",
+        "timestamp": 1796028845
+      },
+      {
+        "title": "NYT Connections today hints and answers for Monday, November 30 #1,268 - Tom's Guide",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04QXVCTEpsYnM5ZThKU21mSjh1d1p2T2V2STRieHZWMEd6RktvWmhRQXI1NE1PdVRyVnVVUU51Nm1ZZVk3dldsYXhrZlFQWFl1QXhwdDU0NkMyZmhxYWdIVjRsV3kzQzA?oc=5",
+        "source": "Tom's Guide",
+        "timestamp": 1795989129
+      },
+      {
+        "title": "Paramount Plus US in the UK: How to Watch It in 2026 - Gizmodo",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xSmZST0hSZkFEUVJFVkhVUmxzbUtfVHhvaW1LdTk0X21CYTZDOVdXVDRYOVo1Z25jX2RlclUtU1hxRnpOMnNlcHJXTTRjczRpczlzeExDcEc4cDYyUUctc0FSd0xrdw?oc=5",
+        "source": "Gizmodo",
+        "timestamp": 1795952449
+      }
+    ],
+    "streamers": [
+      {
+        "title": "How To Watch FIDE World Championship 2026 Game 6 - Chess.com",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yY09iWUE4QmJ5LVlTMXlFenNxXzNfbFFhLXQ0eEg0b0Z1N0t3VWQ2cHI1cDViVEtoQ1luUWFYcnZOdGdJS0oxMjFEdzY4RGlvZy13Vzh4aUotZ2RtNWlXdVFBVmdia2YybEd0SllDcW1Idy1IMTdSaDR5cFdhdw?oc=5",
+        "source": "Chess.com",
+        "timestamp": 1796022000
+      },
+      {
+        "title": "Wemade Concludes 'YMIR Cup' Season 3... Kings Wins Back-to-Back Titles - Inven Global",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYjFuRllYQWozSkhRWTdTTHVDMWIydW9HN2lHVE1nQTN2Q2s3bGRWbThzazYyQlRjVl9MMnZYSHVKeGlLbU4tZEp3SzNwZFNmLU5fcDgxdm5mZVh0cW1NRDRfT09xVDh6ektlaU1tVG9qSXc1bzRXcHpIMVlVYVktMm5CTTh5b2JNRktrZk5ubHgydWdXdjY3TjlmMkpxa2RmLU4wakhSNFhMbzZZ?oc=5",
+        "source": "Inven Global",
+        "timestamp": 1796020852
+      },
+      {
+        "title": "PMGC 2026 Group Green Day 2: Livestream, teams, schedule, and how to watch - Sportskeeda",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPenR4ZnpwSU1wdlJTbjFCU0dVeDN0WllteGtjWlpXUUVjNjBQWl91WlFFRU9GWnIzejFOV1VZaC01RExFSEdidlljSjF1Q2Y4YndCWllxZklBNExXRTIyVGd5aFg2VVZZSUViQVZnRHNNNGdWajBqUWJNekEtdi1USEJDTGJ1aHJJSDVGcWxfNkYtM3l5Y1ZSRFJYY1BpWnpvN3c?oc=5",
+        "source": "Sportskeeda",
+        "timestamp": 1796020440
+      },
+      {
+        "title": "LINE Games to Showcase 4 Upcoming Titles at INDIE Live Expo - Inven Global",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOUxSMHZaaElWX3RVdWIyY09MYy00TzJMTlZsdzRNb0J1Q3NWSHVIenFXUkt0ZEtqSnVnWFlzTE9EUEZNeG1kQ3NtRGxKRnJmcVhnanFNVkNtdUs4ZWsydDF5dDZ5a3gzUEw0TGg4MU5UMjFyU1F0UU1PNDFXNVlyOGlfQjQyOVhGallKVmlwTVhzaFBGZ3IyUzJwdGlycEYwNzNCSA?oc=5",
+        "source": "Inven Global",
+        "timestamp": 1796019564
+      },
+      {
+        "title": "Free Fire World Series - Global Finals 2026 / Co-streaming - Esports Charts",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeVI3emdiSmxCd1JaWVFBbm1fN1c1R1JlSDFjLS04TzIxdURwWXlrSm9WSkI1NnhDTFRQaFVSeUxKeG5WazJkdWJlbDA2NFhuaGpOeE0zaEdvS3p5ZnkyWWNPYlFlMzBKOWtJaW9GNmpTai1KRWNYXzh0RzVUVFh4RDVueWdDZVRjNU15dWo5ZllUNG9YZUJxRkZDenJwQQ?oc=5",
+        "source": "Esports Charts",
+        "timestamp": 1796011720
+      },
+      {
+        "title": "Did GTA VI Take 31.4% of Gaming Attention in Launch Week? - stupidDOPE",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0p2WHdnUnpiSFFoNVpaOFJMZXdETGRsZXNqMThxWDkwTUpyb0NGNmUtU1FSdGx2UVJNaDJZNGxYcXFMZlFnWFNYVzJQYnlUdC1FQ2NQb2g2YUdSa3Z3REZUdHpTT0hqWjlYcFd4ZUxDQ0I5eXdCUVd0Q3Z1WDBKMzQ3S2ZPUFBMZEkyS0hvSlpZeThWcGZHcGVqMENFMXBxZWsta1QtQ0FYWGw0dU1XaV9XRWFSZw?oc=5",
+        "source": "stupidDOPE",
+        "timestamp": 1796007546
+      },
+      {
+        "title": "Line Games to feature four new titles at Indie Live Expo - 게임메카",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KeUtQZjBIWjFMS2VvM2ZZenhxd3lLX3QwQmN6aG91d29OX2V6RXRmTnJUUWJ6QW51Q0paMm5UVUV4RFB5Zkk2SmRWX083Nk05Qjg0N3hRZmZTV2o5?oc=5",
+        "source": "게임메카",
+        "timestamp": 1796005719
+      },
+      {
+        "title": "Dominating GTA 6 PS5 player count leaks from PSN, still rising after release date - Notebookcheck",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR2g0R1JkWVdPX2U5Q0ljZFByemt0WldWcTVBVGY4eEd5MGx5TGZyYTRhdGNnVnZIZ01ibDBCZXdXWEM0d0ppOGl4NVJuTmpLcXlJUlQ2SnpGcERVdDJQZGVRVUYzdC1QaWF2WGUxSWxSRU5yQkt0eHhabU5oMXpXNzIzM1gySHpBd1ExM2lkOVNNSmxQRjNnRzVvSklwSEJuWXpEdHNtaF9WalBITlZYVDg5Q2NzOHhURW9GYThQUUlQbjA?oc=5",
+        "source": "Notebookcheck",
+        "timestamp": 1796004420
+      },
+      {
+        "title": "“It’s Really Not That Deep”: Nick Eh 30 Responds to GTA 6 Backlash - NewsBreak: Local News & Alerts",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcVdwOHE0bF9NQkU5N3ZVaVBKUy1oYk5zWFF6dGRTbjZxZTNNQjdjRHU0Mmp4Slk1SnFYWHFIX2RoNkJxU2I3Y0pXSEtaX0hlblhyVHA2Vm1iZ3hSaVBGVy1IM3o4aEF4c3dNNFRkOGkyQVYwTF91dVo2YzUxVkU4d2NfbUdfR3JoQUdrOTQ3bS1OaWxLRnIza1FVekxHSm9PNGF2NmxrT251NGx1MlJhWHpGVFItREJjZk8yRld5cFAzWDYxeksw?oc=5",
+        "source": "NewsBreak: Local News & Alerts",
+        "timestamp": 1796003134
+      },
+      {
+        "title": "Twitch streamer calls for refunds after power outage cut paid Tokyo Dome livestream short - Dexerto",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcUx0VGNnZVZiLWNHLTE4TS14S1lHRlVhdlVyRmRleXZHbFpxdDBpbUNDalZtTHlMempvRHkwZzVLRWVoRHhGdzRxM2R6QWMyU3lZcWZVQ1hleVRwaS1mSG9EWDJFRFhVbXVHdHVXMzJyRWQzNnlla1FNcENOai0zQXlBWlBqaE1jZXJQYWFxRFRLb256Um1ETl8zZGZVQ3diZlVnNGNXY0I0ZEY5RDZGXzNQOTRScGMxMTFFd0VGQTI4RER0SkpXSA?oc=5",
+        "source": "Dexerto",
+        "timestamp": 1795996273
+      },
+      {
+        "title": "GTA 6 launch triggers sharp decline in general online game interest - 게임메카",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4SmRRRGxsazdNaXpzTDRaU0xaSWNSRlpaMzJCYjBaM2c0ellpdnRWcDFxd3liQVNqM1dITUtwUHVWVHU2cHRwTmttczRPak5WcDRELW80RnVPQlR0?oc=5",
+        "source": "게임메카",
+        "timestamp": 1795994871
+      },
+      {
+        "title": "5 Interactions You Probably Didn't Know Existed in GTA 6 - YouTube",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBDdFl3VV9td3dPLVQ1WWRfNnpCUk01VkZMZ1c3MHlrY0VmbFZQUDZfWlkxTFhlaTNfV3NSclhYNDQ0Zw?oc=5",
+        "source": "YouTube",
+        "timestamp": 1795982107
+      },
+      {
+        "title": "LAST MAN STANDING l Everyone Died Except Me... l Insurgency Sandstorm - YouTube",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsSjFBSjc4VHQ1YURRUGVkT2VaZWNCenBoUVlPcktqLVpDcTVUQzlObDNHT3hqOGx5bFFmSlN1cUdMRFlJREl1bWZfMC1STEkzRTg3NTRCbFE1bFR6?oc=5",
+        "source": "YouTube",
+        "timestamp": 1795973637
+      },
+      {
+        "title": "Honor of Kings Nation Clash 2026 - HoK - Viewership, Overview, Prize Pool - Esports Charts",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuVGZta1VTMi0xei1yVm5kSUYzYUs4Yzlmb2VYbkhuaUg1M01OamtiSDZxTVNjdG1VaElTaVJlbWMxdm94YzN0U2Zmcnl1OWItTWlDZXkwWjgtWFhaelItdmtzR0tZcXBfLW5EQnltU2piQ0Ru?oc=5",
+        "source": "Esports Charts",
+        "timestamp": 1795964421
+      },
+      {
+        "title": "Frenzy - Diablo 4 Barbarian Build Guide - Mobalytics",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CLWUwQXNzYTB5amptVlhnbk1ncEhfbjlyeUY5bUdieU5NdUhlR3F4OVhiaDZtOHNRakdmcVIwS1NWcjB1NGQzT1QwUVAtUVNKYTlvQjI4UW9sY0FONW1tZ3ItN2ZveWhDYWI0?oc=5",
+        "source": "Mobalytics",
+        "timestamp": 1795951649
+      }
+    ],
+    "mobile": [
+      {
+        "title": "Londoners get their chance to become Prime Minister as viral political game No. 10: Full Confidence gets major new update - London Daily News",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPck12RWVfajAyRi1QUkRWLWFnZWZEcmZLMHZNbG5lZDhXc2c5MFE5Y1Bsbl9hUmJQY0FVYWpWYmtZWGlBWms1REFocFBhQ1N5b2tFdHlHMm5tZTBId3BxcWlMcXFvTUNUZ1F6dGY3cm9OclJodHJQS3JzRG9DOE1YdXdRNGdBQXFKVGNSUTBoQlNVMlZFZGtKVnBFUFJwM2J6b2JuRy1TMmFqOGYtQUxfUFFVTVAtU1QyblNtSEZOczVhZ194eEtlSTZXenppZWJwOE55OVhQVTJ0SVkxQWptOWRoTQ?oc=5",
+        "source": "London Daily News",
+        "timestamp": 1796029420
+      },
+      {
+        "title": "Sensor Tower: South Korea's Gaming Market in 2026 | GameDev Reports is powered by Mellow - Substack",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3WDZFZGxvN0wtUTJBT2RVWW5Wd1pMMUNUNDFRTjVfbkF4SGJqbmZzSFFXR18yZWtHTV9hT0xkV2hBVDVRUlpEVXVIVE9IcEMyMnNEeXRRS1JSQi1SWFFFZnVBM3Q1VTdmRm93bk1mQldnREN6Yk5hN05n?oc=5",
+        "source": "Substack",
+        "timestamp": 1796027462
+      },
+      {
+        "title": "Securing HTML5 Browser Gaming: TLS, Clones and Round Logs - shattered.io",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTjlrZXVwbFVtQlA3SzktMmloekcwMmlkRUdIdjJmVkNlQlpLdGlrdHE1VWpqUlM1aU8zM0tUeDBaRHBFSkt1ZkRITzBYMEZkcllFUGgxa3lCN3dwRUdDNlBnWms4Rm51M3FCbzh5VjhUaEd2NzdIdmhTNkU1SUV3MTRVQ3FpWkE?oc=5",
+        "source": "shattered.io",
+        "timestamp": 1796024106
+      },
+      {
+        "title": "MagicWin Review 2026: Games, Features & User Experience - Nagpur Today",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYTQ5QU1jTEJ6Z0lmLVpWUTB2QzB5cUZMT1RhanU0T2NraFRjdkdKYnpQU0Q3YnVzelJMUUpBVU5TeDQ1cnNuNmJUMVVkTmdmNnNDRUtPbmZkYVBEMDVVNGNyWEpjNDFpTnJBQkFKOXVpUjhLZ2ZLQ1VyODlpQkJONWppWXNic21YYTB3V005THc5eFFhWlpyZg?oc=5",
+        "source": "Nagpur Today",
+        "timestamp": 1796023457
+      },
+      {
+        "title": "How to Download 1xBet Chicken Road Game for Indian Players - Nagpur Today",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOTkxM3FvQUw1bXlwZ1FjaTRQT0JyNURjLUx2TE80dnk5SUtvTnUxeEUwVEF4TFF0R1FNZUpyRDhvT3F0RUgtLW5CN0xJVU9jNmRJRDloZ190Y2ZZclRFVHE1R0sxVkZ5REpoZkVScFkyZkxXUXBKUXBJUkhBMFp5SkxoZHBVX3hIMEFmbjh2Yw?oc=5",
+        "source": "Nagpur Today",
+        "timestamp": 1796022131
+      },
+      {
+        "title": "2026 Asian Games Esports Events Mobile Legends: Bang Bang Qualifiers - MLBB - Schedule and Results - Esports Charts",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQk54UmpXTldmcEkyeFB4MnR1T0JoMjFFTjRoRDJ0dGV4dVplZ2hCRkVaLTNpRlBUOWZUNGZOSG1KOTJ3aTRpbDVlLTZSUmVSUExqbllSZ2lFUms1bzJCeXc2V0NKSkUxM0FiNVdVTXN3ZkFlUmtaOGZLZlJTbHduZFF0bkFFRkpLT1VLV3pESjlGeHVESHVQLVE2UEFTcmhIVm1lcXY1Rmg4QWwtTms5NHZwSG55UmpjNXduVkdqZ0hPdw?oc=5",
+        "source": "Esports Charts",
+        "timestamp": 1796007105
+      },
+      {
+        "title": "Neowiz Signs New Publishing Partnership With Winterkeep Interactive - Bleeding Cool News",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdEJMZWpJRVB2ZWpJMDBydG5lOE0wdnphN3MxdmtpNUg2cnIyeVc2M1Bad3dkWGlmYkhpRC1VdTlOM0c3RXF4YWthSVFpMnNCeUtZcHFLS1M1LWxCNGVIQWJrQnFqTFMyMkRSWkg2clZXVU10NmNmSTM2YXpwUzc3X3VwSFd5dmxjQjd1MVRoUnFJYnlQTEpPa2xreVVkaUph?oc=5",
+        "source": "Bleeding Cool News",
+        "timestamp": 1796001128
+      },
+      {
+        "title": "GTA VI First-Day Sales Hit $3.79 Billion, Outpacing Any Movie's Lifetime Box Office - News and Statistics - IndexBox",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWmtjaWZaMy1STG9QUk9ibl9nNXpmQjN2ZUVGRWdLcEE3NUM5V2ZqNWhIMnVuX2s1eHdNT0Fwb3BBR2tIY1ZYRUE1V0RKaDZLUy00X09pNHcyM2xlQThWTTJkSjdLNThKeHRCdHN0T05lS1BSM2k5RzMzQUF1SGFiVVhOUUExRTBremJLR2FEZUZjWUl4N0ZLcWVJZmd0Nkp6ck05M0MwZmY?oc=5",
+        "source": "IndexBox",
+        "timestamp": 1795992059
+      },
+      {
+        "title": "Video game equipment stolen from parking lot of MetroWest shopping mall - Sentinel and Enterprise",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTW00aGI1ZUN4a0xwOFZ2RmRPSmJ6UVVPOUJMODQtTUFsM1Zna2J6VDNnbWE0N2p2YWEtcDBrT3ZmOUhlRl9EOHlybHVoenAwaDFlT3ZLczRBb1piUGJGdnRYTUZzMXFvck5ZbmlhV25CektfaHRGQWNyYnNqakxIcDFsbjRFNGxDRHRGSXBYUUJJSzNiTFhiVVNUaHZIVDN2UWV1dXVxV3E2Wml5RW9ITFFOcDFsNkg3Y3NqbTBB?oc=5",
+        "source": "Sentinel and Enterprise",
+        "timestamp": 1795991508
+      },
+      {
+        "title": "Wild Tornado Casino Mobile App: Your Ultimate Gaming Companion - Nerd Zoom",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNkVCNzBleWFDYno4VVY4V0lVMDUxU3dSd0liVm9pZmoyMnRhX3hYOGJBUlZLakNrQjJ3SkZGOWJHanVWMnVzYTc0RHFPb0dUNFVRUHNMWjRNT2MyTjNVMXRTM21PUGljNGxnNWNsanAxU1Z6QjdLNjc4LWNvaDhZSXZtQ2d3dWgzSGhuVFlFS1dVcXM?oc=5",
+        "source": "Nerd Zoom",
+        "timestamp": 1795976147
+      },
+      {
+        "title": "UK watchdog bans 3 Kingshot mobile game ads over misleading gameplay - PPC Land",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcGxhVHlBOFd5a09uQkp4c3dPZUpQNW42bzVIcEJzSDRaNy1VRUpkcVlkdTc2ZHkxVUlJeUFjeE9zWVVMeE9oTGM1aVc2aGNpZFhFemtMdEp1akVWVzY2Q0hZM1BoVU1uZnhqSmlFUTFrNVk3MklWWVo5T3BxclYwWk5nemZaSWpIYVAwblVFNA?oc=5",
+        "source": "PPC Land",
+        "timestamp": 1795973145
+      },
+      {
+        "title": "Watch out for the dodgy 8BitDo Pro 3 Tomb Raider deal: try these instead - Creative Bloq",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNHYtWjZ5NjZpRG1xQVBBclNub3FxUVVBVXgyTkpMM0JLOHIxeUx0bk9fOXdHYWU2dU10OVMyeWxTSGV4ZTh0ZmJpcWgtQlhPNEJWS3NGWE1qSERMQ3EyM1JBZ0ltTFY4UURCOFpLMlpMclN2YzkyLXlFazhILVJHZnhVUEt5WWRPYjB5czdPQ3ZCMFpQbzBQNERHSFpPU1lNdnVzc25lRFAxWUdLMnJvRVlHekMyUEQxTWxzcUdtT1YwQUNwNVk3WldZV0h6V0p2Njk3Vg?oc=5",
+        "source": "Creative Bloq",
+        "timestamp": 1795971600
+      },
+      {
+        "title": "Toy Story Retro Roundup Review: A Nostalgic Masterpiece - Invision Game Community",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOTJLeUVLLXIwUXpGQTZ2MU0ybDZaVGRPdkozMlNYVHBEcVQydHJiNXQwUHpvZ1JHNWpOR2FXVzlIQV9zdERiT1pkQlRsM1dSY2tJbW1WaWlfUXQzRjRTNlJvVUJoUzVmeDdySHAwRUprc2ZuYm9GcE9VR3FoNmJsanQtNDV1NXRhMzBGRzBvQVM?oc=5",
+        "source": "Invision Game Community",
+        "timestamp": 1795967028
+      },
+      {
+        "title": "GTA 6 Xbox Cloud Gaming Not Working? Missing Play Button and Disconnects - Gizmo Times",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWGNpTk9YN0JhYnNVYWtZd0J2N3Bxc2haWkRRTDVuSVZvbm52T1hEem1fcDdzUHBsd0ktZWxnRTA5SUpNeE1wd096MlNrRmZuei1zQlphdk1OSUNnZ0ZWdTZJT0dEN3VGSXVuaTJaSlhGaU9zSFVfRGZtUEgza21JdQ?oc=5",
+        "source": "Gizmo Times",
+        "timestamp": 1795966437
+      },
+      {
+        "title": "Betway App: Download for Android & iOS to Get Welcome Pack - ToffeeWeb",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FMzQyV3BXZnMwY3duWmcyTFBmM3FsQVBPWHN5MFJWQUl6NkZmSEZDR200TUZkWjFlWGZnNG1od1ZUaERsOFppWHNLRUc3VlE2d3c?oc=5",
+        "source": "ToffeeWeb",
+        "timestamp": 1795956911
+      }
+    ],
+    "all": [
+      {
+        "title": "Plug and Play urges Cyprus gaming startups to apply for second cohort - Cyprus Mail",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS0JIWV9zQ01HQ0k4VFpTZDB6OTI3eHY2bmliUlladFUwQXJ3ZGZrVF9NcFNEd2FtTnpmal9XTnMtbUhqdmNGVHIzTUNmckJKVXdmeXREZ3FuZWlyMlltalAxM1A0LVFNODJNemQxeGpuNU1oMHFIdEJSTE1Qb01TUnVMWFF0cS13YmNfb1BLcWhUWUZxTmVlWGlqX2t4Q3BPUVVsZFpHWQ?oc=5",
+        "source": "Cyprus Mail",
+        "timestamp": 1796032851
+      },
+      {
+        "title": "How to Fix ROB RUN Getting Player Data Stuck Error - powerupgaming.co.uk",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbjVQRnpuRDcyNkxCWWtuZDZocHR1MFRkb3p6QWptUVpEZHQ3WG16Tkd2azVscWFYWFFEcXZBTzUxcXRTTmZ0RWhHSmgzVVdacHE2TGJ4WmRRUzlOa3NSTW5aOC14Y18xNWtWWEtlSlA5aU80V0VTLXBORHV5aDJYSy0xZHo4ZVpTcFVpcGhiODZGVmRQ?oc=5",
+        "source": "powerupgaming.co.uk",
+        "timestamp": 1796032735
+      },
+      {
+        "title": "WuWa 4.0-4.3 character roadmap leaked (Wuthering Waves) - Sportskeeda",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSmZyd2RFbzl4QnVTLUlsRlB1YjFVYV8xYzlRWlE5STdyUUl6QkFNOF9iVDM3UXJyRVF2SnBUOXhxdkJULU43NHowWnZ4SGtHQ3hjSGVBNG11X19SMDVSWlRhYTZNRWI4NHlaYmlJMTdiX2dkS25udnNGeVNtWmRFVklZZzJGRkMtWUZpdHRMajlvYUk?oc=5",
+        "source": "Sportskeeda",
+        "timestamp": 1796030220
+      },
+      {
+        "title": "Londoners get their chance to become Prime Minister as viral political game No. 10: Full Confidence gets major new update - London Daily News",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPck12RWVfajAyRi1QUkRWLWFnZWZEcmZLMHZNbG5lZDhXc2c5MFE5Y1Bsbl9hUmJQY0FVYWpWYmtZWGlBWms1REFocFBhQ1N5b2tFdHlHMm5tZTBId3BxcWlMcXFvTUNUZ1F6dGY3cm9OclJodHJQS3JzRG9DOE1YdXdRNGdBQXFKVGNSUTBoQlNVMlZFZGtKVnBFUFJwM2J6b2JuRy1TMmFqOGYtQUxfUFFVTVAtU1QyblNtSEZOczVhZ194eEtlSTZXenppZWJwOE55OVhQVTJ0SVkxQWptOWRoTQ?oc=5",
+        "source": "London Daily News",
+        "timestamp": 1796029420
+      },
+      {
+        "title": "I’m a tech editor and these are the Nintendo Switch deals I’d shop this Cyber Monday - The Independent",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ012bVdQWjJTZTdySUNIa04yOFBmVWxKVmNXblFrNUgtRDYyWkhFellEZElxbzJPRWxUVDlPM2hMVDI4eXdRRTNwLXFHdmV2SS1LcjRnMXJGb3RPY2hydFFQSDNEYlN4aE1YbHZmbTlSYXUzZ3Y4UHhzUllHaVdqWGoyNU9tQ0VrSi1jMU1ibDl2c1VWcXFvUTI0VzZYZ05Nal9EUF9naVVnOUtiU1ZvbVlYd0luT3NQ?oc=5",
+        "source": "The Independent",
+        "timestamp": 1796029140
+      },
+      {
+        "title": "How to Make Money Fast in GTA 6: Best Methods by Chapter - hablamosdegamers.com",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xY3c1MDdFQXhyUGRfOVRoMkpMUXRHVkc5TnAwQWRPd0V1emVJYWV1azlIY2tYZ0RpX1hrakF3bnA5RDR1NnZnVmJndFhaN0V0UDh6b25SN0V0MGtiREZQaHRHV3Yxa0FGaFExc3lVTDRkcHJP?oc=5",
+        "source": "hablamosdegamers.com",
+        "timestamp": 1796028845
+      },
+      {
+        "title": "Mindway AI joins Betting and Gaming Council - InterGame Online",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYk1VNHd5YTlORERBZEZacGUwU2tlMVEyQURwZWp6dVNHVGJSSTVubHVRdVM2c0tFQ21QLVFORGVNVlBOZDhPQk9GVndUYVZCMERVZ2h0aXdBZjVCVW9mTDdmZEVlRmlTaHdFVlVRS1loMnJpMFltVUdpT1lZZHY1YXJKYm1WUFR0Z0tqaG9acGRzdw?oc=5",
+        "source": "InterGame Online",
+        "timestamp": 1796028369
+      },
+      {
+        "title": "Hackers Breach RuneScape Systems, Triggering Game Shutdown and Security Token Resets - CyberSecurityNews",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zRU9ncjJVZTVtZVlTQkNCMFZIZHgzcjVXWE1LZ0NueVVOdXFMQ0JsT2hBSl9vUy0wZUM5Qzd6dl9zak9tMUlBRG84N1BuejFfWS0zcVNOWXZ5WHlNWGp3S2VR0gFnQVVfeXFMUHp6NzItSjFQVjk4ckw5Ul9ubDNZTlFIZVNlUU0tVko5WkhPZXFzMl9OcU9mZUNVUFh2R0ItYTFvdUN0Vm1ZQUhjS3NyOEswRE5XeDB4WHVZTWRUYXMweURsbkNpSy1lUQ?oc=5",
+        "source": "CyberSecurityNews",
+        "timestamp": 1796028107
+      },
+      {
+        "title": "Roblox Game Codes [November 29, 2026] - Sportskeeda",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ma0pGWGxHb0NOQkpDN0VMbVNwb0NJeDZmaHU4ZlViZDlGVGVYOHpDdlpJbnNsU0NNUTBxV2Fva2k2bTFlU0tZdEN1T0g0VVI2RVhGNzU2Y0F2QnBYak5wbktFTGhSWGxMSjkwajQ1NA?oc=5",
+        "source": "Sportskeeda",
+        "timestamp": 1796027706
+      },
+      {
+        "title": "Sensor Tower: South Korea's Gaming Market in 2026 | GameDev Reports is powered by Mellow - Substack",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3WDZFZGxvN0wtUTJBT2RVWW5Wd1pMMUNUNDFRTjVfbkF4SGJqbmZzSFFXR18yZWtHTV9hT0xkV2hBVDVRUlpEVXVIVE9IcEMyMnNEeXRRS1JSQi1SWFFFZnVBM3Q1VTdmRm93bk1mQldnREN6Yk5hN05n?oc=5",
+        "source": "Substack",
+        "timestamp": 1796027462
+      },
+      {
+        "title": "What Happened to Ragdoll Soccer: Roblox Game Deleted? - Beebom",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNXN2bnBhSmhBQXVSSEhaczVjeGJFQUJxb0hvaExuRWZYZVBEXzRXYVIwb1dVaGdXZzVjNE1DaExxUDAxaFB4NGV5VXV1WEE2dU1Pd0p1d1U0cHg2azVUM09ENWlIVHpjUFFJY0dENFNhbUhjNV82cFFJNDlZVm5JctIBgAFBVV95cUxNNXN2bnBhSmhBQXVSSEhaczVjeGJFQUJxb0hvaExuRWZYZVBEXzRXYVIwb1dVaGdXZzVjNE1DaExxUDAxaFB4NGV5VXV1WEE2dU1Pd0p1d1U0cHg2azVUM09ENWlIVHpjUFFJY0dENFNhbUhjNV82cFFJNDlZVm5Jcg?oc=5",
+        "source": "Beebom",
+        "timestamp": 1796027040
+      },
+      {
+        "title": "Three Xbox Games Are Shutting Down Their Servers In November & December 2026 - Pure Xbox",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMXpIcUNZTEpTeTFfdmRPVi15N3hiQXZCa0Vnc3pwNDdqZkh5cW5tMUFkZmcyaTE2ZW1EVzFlVEJwUHZGTVdrVlFjb21hM0ZKMVB3LUJ4RVVIaGU5QnNvNVBFdUx6bjdXTklscWtvcnA1bXUyR3dKWTFHWDczTnZKR3E1VU5NeU1sdlpWbXc3WXJiVmpHdUVsNi16ekdmT2NJNzRDR0hOMDk0dHliTTB4cWNlMXBBYjQ?oc=5",
+        "source": "Pure Xbox",
+        "timestamp": 1796026913
+      },
+      {
+        "title": "Today’s Wordle hints and answer: November 30, 2026, solution #1,990 - Tom's Guide",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yckZIaXRoYi1wdURnTWRpYkd6MUxkeGE3YThVbmY1bVhoc3dFRFVPR3hHTmpJdHN0Sm9wNHBCaVE2LVdnUnpXeFBEWGlsRTVSWmptenAyTG9YZlFIVjBORngwM1lIczNYbWZZ?oc=5",
+        "source": "Tom's Guide",
+        "timestamp": 1796026520
+      },
+      {
+        "title": "Gigabyte Traces Restricted Nvidia Servers Reportedly In China To Malaysian Customer - Yahoo",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaTg3R2N2US1kaFlzYnBQTEN4NDJxTjFGOFdPNy1yendfbkVfT0JVc1VWd2ZFem1FOUhuSlFacmk2dzh2d1NGYV9BRDRIM2VwVXhNXy0tYXBidDN1NVNUTVVWazBvMkdzalozbXFwNHNYcXJhSjFNWVVWRjNzbkZveFpSMTRCSjQ1RWM4YndZcHgzal9x?oc=5",
+        "source": "Yahoo",
+        "timestamp": 1796026500
+      },
+      {
+        "title": "VR, AR & XR Release Dates 2026: Every Headset, Game, and Accessory Coming Out - https://vr.org/",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBQZ0xCelplVmJaNHp4Vk5tTjdPS3VLTHlwLVZYaHh0SHJCNG1GWEF4V0FhNURCMHFkZlg0QmkxeDNPei1pMXc?oc=5",
+        "source": "https://vr.org/",
+        "timestamp": 1796025794
+      },
+      {
+        "title": "GTA 6 money guide: how one bank vault run can bring in $300,000 in marked bills - TweakTown",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdjJJNlZzLWdXTkVHTjdzdEJGcjY5SkNsVW9iMnJNVjF1cmgtZzZWVXByWm5nUEV4Tk1FeEZILVl6dVNBam5QRFFmOXR6dkc1bmxYQU5uc3NaWDdYdXhXU1lfWTJwMFl0UlUyLUtYY1g4X3RqWWVzMnRqX2hpa09CQ3J3VjR5ZEhCMm5rcVh4WFVfRlJpREhfRGk1cEpibXZ3akYwb1dFRi13di1HbDhFS1pENV9NVTdfeUJmVDFrdl9yVW5hMWF1dEdSeS0?oc=5",
+        "source": "TweakTown",
+        "timestamp": 1796025731
+      },
+      {
+        "title": "'Larper' is the internet's new favorite insult. Here's what it means. - Mashable",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vX19leWEzeXhiTjhNTDVyUExlaU95NDlSajNySVpRTkJLUUxzM2VWaWJ6bVhVX2JjTHkyZzNzbEdYUzdXZFJIRHRFSDRpZjBVNl9HLTVYX3dYODFhU3lFWkZNaUJuRGVpUzFDMmIxSVJVTV94?oc=5",
+        "source": "Mashable",
+        "timestamp": 1796025600
+      },
+      {
+        "title": "GTA 6 PS5 players say an HDR and 1080p settings trick restores visuals after first patch - TweakTown",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbnMtb0poNGxEeGdJSjZVTmpNX0VHU2c5M0thc3ZZTFJ5Tm5nd09FX0NteUpDbllSX1RSTFp1TEQ4SC10Y05zRDR3b0xjUnlRV0Q4YWc1OWFrMVNYaVBWRVFkeW9HMnkyY0NPWUZYYzRnVzVUeUJGNDlELS1DZzFOWEp2c2RaTkE3eS05TGN1alhWZlBWb1NNODdEUkRqSXF6OXR3YUl6YkJHX1ZhenBBM05iOWZqX2VDMWRFWVhwNjY0c3IzdnB3R1ROdTVHZG45UkZv?oc=5",
+        "source": "TweakTown",
+        "timestamp": 1796024412
+      },
+      {
+        "title": "Securing HTML5 Browser Gaming: TLS, Clones and Round Logs - shattered.io",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTjlrZXVwbFVtQlA3SzktMmloekcwMmlkRUdIdjJmVkNlQlpLdGlrdHE1VWpqUlM1aU8zM0tUeDBaRHBFSkt1ZkRITzBYMEZkcllFUGgxa3lCN3dwRUdDNlBnWms4Rm51M3FCbzh5VjhUaEd2NzdIdmhTNkU1SUV3MTRVQ3FpWkE?oc=5",
+        "source": "shattered.io",
+        "timestamp": 1796024106
+      },
+      {
+        "title": "MagicWin Review 2026: Games, Features & User Experience - Nagpur Today",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYTQ5QU1jTEJ6Z0lmLVpWUTB2QzB5cUZMT1RhanU0T2NraFRjdkdKYnpQU0Q3YnVzelJMUUpBVU5TeDQ1cnNuNmJUMVVkTmdmNnNDRUtPbmZkYVBEMDVVNGNyWEpjNDFpTnJBQkFKOXVpUjhLZ2ZLQ1VyODlpQkJONWppWXNic21YYTB3V005THc5eFFhWlpyZg?oc=5",
+        "source": "Nagpur Today",
+        "timestamp": 1796023457
+      },
+      {
+        "title": "Automakers Are Quietly Halting Weekly OTA Updates - Motor1.com",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XNnY5aGNhNjM2ZTFRalFsQUVrSnRiSmt4bXhvSUhMYjlmS0JvOVNoNnYxOGhkc2pfSk51aF9HLXVuTnUwSGQ4VFZLZnJSNnB2UG1ZczdZTDh4Y3BuRkRETzE1U2FjUkVlZ0wzcFR5a1VqMWVrc0NVOWNVWQ?oc=5",
+        "source": "Motor1.com",
+        "timestamp": 1796022657
+      },
+      {
+        "title": "How to Download 1xBet Chicken Road Game for Indian Players - Nagpur Today",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOTkxM3FvQUw1bXlwZ1FjaTRQT0JyNURjLUx2TE80dnk5SUtvTnUxeEUwVEF4TFF0R1FNZUpyRDhvT3F0RUgtLW5CN0xJVU9jNmRJRDloZ190Y2ZZclRFVHE1R0sxVkZ5REpoZkVScFkyZkxXUXBKUXBJUkhBMFp5SkxoZHBVX3hIMEFmbjh2Yw?oc=5",
+        "source": "Nagpur Today",
+        "timestamp": 1796022131
+      },
+      {
+        "title": "How To Watch FIDE World Championship 2026 Game 6 - Chess.com",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yY09iWUE4QmJ5LVlTMXlFenNxXzNfbFFhLXQ0eEg0b0Z1N0t3VWQ2cHI1cDViVEtoQ1luUWFYcnZOdGdJS0oxMjFEdzY4RGlvZy13Vzh4aUotZ2RtNWlXdVFBVmdia2YybEd0SllDcW1Idy1IMTdSaDR5cFdhdw?oc=5",
+        "source": "Chess.com",
+        "timestamp": 1796022000
+      },
+      {
+        "title": "GTA 6 Gets An Indian Rival? Plans For Ramayana-Based Video Game Go Viral, Producer Reveals Big Vision - News18",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ09QNTd1Q1c4VXVBUFhKVWRwZzBxWmFRTDNDaVVsQUkxZWlQd1ZLMWRnUVlQRlMtV2hoSnladEs5MmdBSjV2dl84dy1xVDhrcS1WZHJZOGw0Wmxfb3R1VDFIMVBZa0VDR3B6RDVTQVZYLUlYWFVSTmpnd2xOejZDMXB6c0k5TmdLY1V6WEp5VGhwUUktVEJQNUF2NkxMMVRmVlE0VmQyRm4tZDhxcVY2UGJqY0FKNjdGaGNhc0hqTDZCU09JWW51VTNlRUZVcjItaEluQ0V2VVNBWkZ6ckRYddIB5gFBVV95cUxQWVlCWGRRbDBINUloZHlmaUFUeTJVM2hsS2RUNm4zLS1IYktkU0pLem4zN3NOMEhUeTNCNi1NaUxpLXJObHl4UzBoU0EyZlZHMjREdVBSRnA4aEdOVTc0X3FPVnQ0ZnhHczdFWVZRd0hXQ3JjQk9rZWc2NWg1c1JyVzBaUDNmYmt0TlRlSTBpQkppUXNuZmZZRWt6QzloMDBvcTVWUk9lNERuSFFQQ1FLMHIzZUxsQ1daOXRBbWlnNU55MlNlVWxpckV2MjlrbUpIcU1odkI1c3l5UG52UllBS0N0VkRHUQ?oc=5",
+        "source": "News18",
+        "timestamp": 1796021679
+      },
+      {
+        "title": "GTA VI soundtrack tops Billboard 200, becomes first video game album to reach No. 1 - Storyboard18",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUWtHXzUyRDhpcjhfbmRqbElWSWhfckpfR3NtNFlrOUpIWWRDaEZZdi1JdzR5c2h2a3NtRTdZSWJ4MkNhZHhCbjJCWDZsZ0xodXpRWm03bGlSVm5nLW9URTlNaXpKLUgybXBTOHg0RVVqNWcyOFBsUUF4Smthc3d2OE5kTUxrTnVSelVyamhMeElFRDB0TUs0XzJiSzM5ak5qN2ZlREZLczFZNi1INVd6bTA5UElkalg0aTM0MHFab2Z5MGNGZk01TnNfMG9DZ9IB0wFBVV95cUxNSUh0c2FpNkRKMTRZak5MRVlOWEV5bVJ6R0sybHIyTmpGODNQNGh4akVWSjhQYVI4NnB6NjR1dVNIUmd4aXFkUHdudkVkVU1vNEg0eF9DOW9fVEZKM1dSMVd6M0NhZWVHeWhrS0xidnNOcjNVOWQyQnNCVm41VTh6Zmh2UFRrN1p1c2hlUVBVcDd4MXdJamVxbXB1NnRCdjJmUENaWGdlVEVmVWIzQU44Rmd0NnZfQU94RnpMd2lDM3JYTDVPdDRUMVp2UTVscjlxZFNR?oc=5",
+        "source": "Storyboard18",
+        "timestamp": 1796021162
+      },
+      {
+        "title": "Wemade Concludes 'YMIR Cup' Season 3... Kings Wins Back-to-Back Titles - Inven Global",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYjFuRllYQWozSkhRWTdTTHVDMWIydW9HN2lHVE1nQTN2Q2s3bGRWbThzazYyQlRjVl9MMnZYSHVKeGlLbU4tZEp3SzNwZFNmLU5fcDgxdm5mZVh0cW1NRDRfT09xVDh6ektlaU1tVG9qSXc1bzRXcHpIMVlVYVktMm5CTTh5b2JNRktrZk5ubHgydWdXdjY3TjlmMkpxa2RmLU4wakhSNFhMbzZZ?oc=5",
+        "source": "Inven Global",
+        "timestamp": 1796020852
+      },
+      {
+        "title": "PMGC 2026 Group Green Day 2: Livestream, teams, schedule, and how to watch - Sportskeeda",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPenR4ZnpwSU1wdlJTbjFCU0dVeDN0WllteGtjWlpXUUVjNjBQWl91WlFFRU9GWnIzejFOV1VZaC01RExFSEdidlljSjF1Q2Y4YndCWllxZklBNExXRTIyVGd5aFg2VVZZSUViQVZnRHNNNGdWajBqUWJNekEtdi1USEJDTGJ1aHJJSDVGcWxfNkYtM3l5Y1ZSRFJYY1BpWnpvN3c?oc=5",
+        "source": "Sportskeeda",
+        "timestamp": 1796020440
+      },
+      {
+        "title": "LINE Games to Showcase 4 Upcoming Titles at INDIE Live Expo - Inven Global",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOUxSMHZaaElWX3RVdWIyY09MYy00TzJMTlZsdzRNb0J1Q3NWSHVIenFXUkt0ZEtqSnVnWFlzTE9EUEZNeG1kQ3NtRGxKRnJmcVhnanFNVkNtdUs4ZWsydDF5dDZ5a3gzUEw0TGg4MU5UMjFyU1F0UU1PNDFXNVlyOGlfQjQyOVhGallKVmlwTVhzaFBGZ3IyUzJwdGlycEYwNzNCSA?oc=5",
+        "source": "Inven Global",
+        "timestamp": 1796019564
+      },
+      {
+        "title": "TikTok celebrates gamers at awards event - Social Media Today",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcC1HWTFsSnQ0NnlqMjI2UG5jbHVkMll0VXVmYjJma1VNVVlvYWJyV3U0Vm9RMWpwWWRpTmZWX05OSlp0SVRXT0dsSDBNMzYzTko2anFGT1FlR3V5UWVpNlFOTnFkYU9WYktJMWVkZ3dGLWtFUm8yVkMySGJrVzNLOVBiTFZyZW9FVTFLS19oWQ?oc=5",
+        "source": "Social Media Today",
+        "timestamp": 1796019341
+      },
+      {
+        "title": "Throw Food For Baddies Codes (November 2026) - Beebom",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jLWQzaWxKYS1acVk2OFllSG5hZU9IekFUUVZVajRVTzhzMzZ5anhsQzcwbHp6T1NuOVpJZjROWmx0V0NMSzRHaDZnV09LNVVGMHkwSktUVXVLMHBPbHhsMEFR0gFiQVVfeXFMT2MtZDNpbEphLVpxWTY4WWVIbmFlT0h6QVRRVlVqNFVPOHMzNnlqeGxDNzBsenpPU245WklmNE5abHRXQ0xLNEdoNmdXT0s1VUYweTBKS1RVdUswcE9seGwwQVE?oc=5",
+        "source": "Beebom",
+        "timestamp": 1796018116
+      },
+      {
+        "title": "Jagex Confirms RuneScape Breach, Tells Players to Change Passwords - UrduPoint",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPamRuMDFwN2Zlc0gzR3NTTDhpeThOM1VmUVdHYXBVRW1IOS1vMFlZNEdfZ0QtUDlEelJqTHlqMjMyRk1KUmF4LTE0a0Q5THBDRXVrZkoxRFVVQ3BaWWwxRlkwX1pJSTNhUms0ZjhZRUJFaVBDRl82LUZTRzBydUZFUDViZTNSVmpSVVRTRGljTTdDZUpkOUhMcnFnM3BxMjZzQzdJTm9BMVI0RjFvTzBnanNrYllBVDlGdExNRzhMNjk5SE1LcnBOazdFdUI3allDckE?oc=5",
+        "source": "UrduPoint",
+        "timestamp": 1796017501
+      },
+      {
+        "title": "Roblox South Asia MD Sunil Rao moves on - Exchange4Media",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc04xTWstd0hKX1JiTGc5cGp3cWt0dUdSdi1RVkdXbG1Gdno0bktUYWp3dVNJVWhDRXMtdmRJb2h4TUVTMkdGYnN0bWY3STdyN1FNZkhBMHRKcVJxRkhXdThySUxLQ3Y4ZktnaEFtYU16V0J1d3dtTy1tT0pxVWdsVmlxTHZIMmJoeWFXdi1XVlBDaTVSWjdORkJyTDBPT1ljOGhpTHZn?oc=5",
+        "source": "Exchange4Media",
+        "timestamp": 1796016558
+      },
+      {
+        "title": "GDC Report: Game Industry Layoffs Rise as AI Adoption, Co-Development and Switch 2 Interest Grow - MediaNews4U",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM2UzMGFpelU1TnF2Qzl2ZEwyRVI2aWhhNkIyM0pWQWNBQTdkRTY5UUZ5TmhUSXBZU25LNzF2Wl9IbU4wNjhIY2luSnlSWGZ0VHFiS3FVZ0JkUXRWNEd1cVFQVS1oS2dXUl94NVg5NTFqUXlBMGhBY2FGSDhNQVhJU01TdE9ZV0QxZUJKVW12cFhFZXV6RlZlSWp4RWs2X1JoMXVqTjg4QVFPcFV1dVlTVnBlbjM0ZXV5NDNOQ0MwOHA?oc=5",
+        "source": "MediaNews4U",
+        "timestamp": 1796016132
+      },
+      {
+        "title": "‘Best headphones ever’ slashed to 50% off - News.com.au",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYk5uZkQ3d1lhWmJyYnJZV3NuQlhHb0NNTzR3N1lHSGRGR3Nfbk00dkw5d1l6Q1d4bXVoVEJaYVB5ZGFxajExc2doelpJMENsNGpsd1VETGlHUjlJRTVLbGRDOWxDOWJvUUJzVXMtT2J1dEctVkpINHJzVG9wS0wwakdnSXRucEx2bmRuUzRWZkUyYzdUSUZ4M25tTnpnNVRUWHdSNFd4TjJnbjB0cU5neDh6V1BEVm04bHNoUjhyS0s1OTJGbDBGdFNyQVJXWVB6UUpTUVdKXzfSAd4BQVVfeXFMTjJ3enVaQWRfcnZjcGh0NmhQbTVoRGRJYnZudnM3NlRwcjJNcm53Q0w3R3VQcFdXX3FLcldjZUczVzFWMVhqQVRqeDByYWZJRzhxRERnY1V3anZBTGY4T1hoLVFQd05CSUZDTkdjR3pLVkR3anJoWU9OMVpjSXdia3FBWXRFVWxEa3lKUURQdG5femw4Y0lkWmNPY2lCRFZDSXliNGZCdnZlRzNGZVpGMVJfb0JuRTlHb25raWk4SGxkbXd0Z1A4amtoZlBZTlJDb2JpVlBITXZPS3NTc2Vn?oc=5",
+        "source": "News.com.au",
+        "timestamp": 1796015192
+      },
+      {
+        "title": "Free Fire Redeem Codes Today, 30 November 2026: Garena Redeem Code Activated, Claim Free MAX Codes, Rewards, Rules & How to Claim Before They Expire - The Sunday Guardian",
+        "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSVBmMEhNWE8yOG9pVGE4V3pFNEpScmpyR0FoZXlWUnNTNUEzRGs4Z0NxQ1pfSVQ0bkR1S3ppMklHbmQ2VGRWOVloYnJ6NnFqLVRNV0l5QUFPeHdpZ2xHWlFxUFI1dFV2Tl9wSEhQcnhERzhmcTF6enhoVUtBQmZoMXVtY1U4cUZ1SEo4R2huTW03Q3FYNnFVVDByN1c3eUx5NDBJMlVuU0xmNU5lTmVyNDZqZWFrY2NfY3ZYOXllaXJfbm8tRXI2Y0J1azdyQlR3dkFYU0ltR3M5VkljWUx5cXBsZy1ZQXN1T1dfS3F0TnM3ck9BY3BBVFU4SG5XckNkTC1sMzhEc09XRU5sZkktWG1BYkF6UWNa0gGeAkFVX3lxTFA2ZGswYzdLVFhZZ3JiRndRZnRuc2syb1RaQ1ZBVFhFX0ZhQXZoSUk2d0VxMHRXVEJDYWpmYkI1a1NWYlFha1RjclRLeWpXMWVXeU54T0dkQXZON3NmNHFtR21QN3pEVGtqUVlXRkRuNld3UXVzZURZRDlDemNmUkVCSTdDX1VGM1NJYUt5TWVsdGpJLUpJeElfZDdUNVJlSWFkYnRHRWt1SFZjem5vTWRHeWgtNlVZQnI2dFFFNUNGSDB1aHI5bzMtWUhzMWRWNjVpMTJoZHhBOXI1bVlkNXdfLWR2YWMwMnB2ZURWQUpvMzdsSEY3ZXljNlduZGo2UlA1MWRiTG1oR05wWDRYeGpHQ3ZMUmhVWmZ6aWRIM0E?oc=5",
+        "source": "The Sunday Guardian",
+        "timestamp": 1796014787
+      },
+      {
+        "title": "NFL 2026 schedule, weekly game projections and live scores - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM1hlYlFuSmd1T3l2ZmVkQll2QmpNZGFJdVc2RzdGWDZlYTRScEJDVHN2UFJxcjJkVS1XOWhGVWhFV1VBelNNV29SQzd6VldUNGRRRlR0eVNmREN3MWIwb0FjMkV1LXZCVEQxblQtcU5ua2U3YjFZT1RpR1ZYN2J4Q2E4MUF3WGgtUUlLUWdhMXBWN285U3g4UzV0U1hCMlVIUGF4elpvaV9EbmV0VU1MYlE0SEI?oc=5",
+        "source": "The New York Times",
+        "timestamp": 1796012696
+      },
+      {
+        "title": "Free Fire World Series - Global Finals 2026 / Co-streaming - Esports Charts",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeVI3emdiSmxCd1JaWVFBbm1fN1c1R1JlSDFjLS04TzIxdURwWXlrSm9WSkI1NnhDTFRQaFVSeUxKeG5WazJkdWJlbDA2NFhuaGpOeE0zaEdvS3p5ZnkyWWNPYlFlMzBKOWtJaW9GNmpTai1KRWNYXzh0RzVUVFh4RDVueWdDZVRjNU15dWo5ZllUNG9YZUJxRkZDenJwQQ?oc=5",
+        "source": "Esports Charts",
+        "timestamp": 1796011720
+      },
+      {
+        "title": "All FL4K and the Last Resort DLC Items Mechanics, Licenses & Best Rolls - Borderlands 4 Guide - Mobalytics",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazdxT2Q0amVZWk9KeHphS3VBWWlUNUQ5ZkVQRXpGQzB0M1l5Z3E5dGhPTHFEd0xheWR6b2JuYzlKMXk5b3JJNnJVMldCLW5hZUlqNlkwWWpPcmNZYUxOMThDVU5hLUpKNkU3d0VTSHNKX1VRRDAwVFV6dXFwRjFUeUFReVExN0QwaG13dE9rVXJaaGM?oc=5",
+        "source": "Mobalytics",
+        "timestamp": 1796011507
+      },
+      {
+        "title": "\"All Out of Answers\": Derrick Henry Left Clueless as Ravens Star's Heated Sideline Outburst Goes Viral After Texans Loss - شبكة تواصل الإخبارية",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrdWltRmxfNTh5QUhEYVlTOGFvaU9mUjVHeVN3X2EyTFJqTGZvSy13SFVMTWNlWXVHSWFtajM4bk9iRFRYdkxmQUtrTXZLV2xvaDhZ?oc=5",
+        "source": "شبكة تواصل الإخبارية",
+        "timestamp": 1796011068
+      },
+      {
+        "title": "‘Hunger Games’ fends off ‘Fockers’ sequel to keep top box office spot - The Sun Malaysia",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObUxkOGlJa082aWFZdGZUQU95WEtxNzd4Zzc3OUZ0X2xPYmhZSUtpWjFVMWJlWXV3Y1VXbFI5VFViWjVTTExBZHRJUDQyUEtPTFJKblc4OGoxN3ZMODlDZ2V5dHpPc1FxaS1DWkE1dk9ILVZMSDY1UzV5QlMxWDlRU2N1Y1lkTUlFOGlJNGR5ZUxGU3dXRUJKdnctN21CdW4wOHVmMXhIc1NyNnRw?oc=5",
+        "source": "The Sun Malaysia",
+        "timestamp": 1796010224
+      },
+      {
+        "title": "Did GTA VI Take 31.4% of Gaming Attention in Launch Week? - stupidDOPE",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0p2WHdnUnpiSFFoNVpaOFJMZXdETGRsZXNqMThxWDkwTUpyb0NGNmUtU1FSdGx2UVJNaDJZNGxYcXFMZlFnWFNYVzJQYnlUdC1FQ2NQb2g2YUdSa3Z3REZUdHpTT0hqWjlYcFd4ZUxDQ0I5eXdCUVd0Q3Z1WDBKMzQ3S2ZPUFBMZEkyS0hvSlpZeThWcGZHcGVqMENFMXBxZWsta1QtQ0FYWGw0dU1XaV9XRWFSZw?oc=5",
+        "source": "stupidDOPE",
+        "timestamp": 1796007546
+      },
+      {
+        "title": "2026 Asian Games Esports Events Mobile Legends: Bang Bang Qualifiers - MLBB - Schedule and Results - Esports Charts",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQk54UmpXTldmcEkyeFB4MnR1T0JoMjFFTjRoRDJ0dGV4dVplZ2hCRkVaLTNpRlBUOWZUNGZOSG1KOTJ3aTRpbDVlLTZSUmVSUExqbllSZ2lFUms1bzJCeXc2V0NKSkUxM0FiNVdVTXN3ZkFlUmtaOGZLZlJTbHduZFF0bkFFRkpLT1VLV3pESjlGeHVESHVQLVE2UEFTcmhIVm1lcXY1Rmg4QWwtTms5NHZwSG55UmpjNXduVkdqZ0hPdw?oc=5",
+        "source": "Esports Charts",
+        "timestamp": 1796007105
+      },
+      {
+        "title": "Todd Howard entered the gaming industry thanks to a girlfriend and a sports simulator - iXBT.games",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORHFyXzNvRlRGaERINUpVX002OTZOVGlGSDJ3ZWNZX2o2c3hZSlpsX0llQ3k1a1JPaFBlZzkzckFmNGt1azA5TndLLXF4WGNwN1lUaE05NkZTUzNBYkR0ZUFBYXZFeEs5UzBLWGNtTk84ZGcxWmRzbmhZMmFkcFJDc1pqczlGNUVvVW96TVdQTW5LUDl3LXMxamxqTDdwdUxGaGJwUHg3UHNGSDFDeTBLZUFySkRkTTlzdDVRcnVsTHV5eENfcWI1YzljONIBywFBVV95cUxORHFyXzNvRlRGaERINUpVX002OTZOVGlGSDJ3ZWNZX2o2c3hZSlpsX0llQ3k1a1JPaFBlZzkzckFmNGt1azA5TndLLXF4WGNwN1lUaE05NkZTUzNBYkR0ZUFBYXZFeEs5UzBLWGNtTk84ZGcxWmRzbmhZMmFkcFJDc1pqczlGNUVvVW96TVdQTW5LUDl3LXMxamxqTDdwdUxGaGJwUHg3UHNGSDFDeTBLZUFySkRkTTlzdDVRcnVsTHV5eENfcWI1YzljOA?oc=5",
+        "source": "iXBT.games",
+        "timestamp": 1796006460
+      },
+      {
+        "title": "Line Games to feature four new titles at Indie Live Expo - 게임메카",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KeUtQZjBIWjFMS2VvM2ZZenhxd3lLX3QwQmN6aG91d29OX2V6RXRmTnJUUWJ6QW51Q0paMm5UVUV4RFB5Zkk2SmRWX083Nk05Qjg0N3hRZmZTV2o5?oc=5",
+        "source": "게임메카",
+        "timestamp": 1796005719
+      },
+      {
+        "title": "AGF Main Sponsor Instead of G-Star... A New Game Show Marketing Playbook - 아시아경제",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pTDl1dFVHbE5teXpBRU5EMGtvRWs0MVc0SWkteTJzZnRnUDh4VTdPTEhuSkZ0NE96UTk1dnVGUEd1MmhPM25PTkg4UTlKQ0VvVFpHTVgwVXFVRDZyZEFwNGptdzMxdmky?oc=5",
+        "source": "아시아경제",
+        "timestamp": 1796004658
+      },
+      {
+        "title": "Dominating GTA 6 PS5 player count leaks from PSN, still rising after release date - Notebookcheck",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR2g0R1JkWVdPX2U5Q0ljZFByemt0WldWcTVBVGY4eEd5MGx5TGZyYTRhdGNnVnZIZ01ibDBCZXdXWEM0d0ppOGl4NVJuTmpLcXlJUlQ2SnpGcERVdDJQZGVRVUYzdC1QaWF2WGUxSWxSRU5yQkt0eHhabU5oMXpXNzIzM1gySHpBd1ExM2lkOVNNSmxQRjNnRzVvSklwSEJuWXpEdHNtaF9WalBITlZYVDg5Q2NzOHhURW9GYThQUUlQbjA?oc=5",
+        "source": "Notebookcheck",
+        "timestamp": 1796004420
+      },
+      {
+        "title": "Highlights, results from the biggest Feast Week matchups - ESPN",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQnBVTVlJaDE4T0lITEtoblJGWTZDaEdCYnliTEhWclh4MVVIakJOYkVxOEc1TU9sdTRnZXJvR2xDWVJveVd2cU5Jcm1Bd1VmNzJsalV2cEdQTlh2OVlWZWZFUVFmNEFDNEp5TWhOT3h0eXNXaU1XbUtESjBQb2Z4Y1VyRDJTMkpjeE1WVjFTdTRrMHJCYUwtckV1UHcya3Z4SWF6MzVHNUZnSkQ0dEZ1X1FuUXNKX1VxaURHWWxscw?oc=5",
+        "source": "ESPN",
+        "timestamp": 1796003340
+      },
+      {
+        "title": "“It’s Really Not That Deep”: Nick Eh 30 Responds to GTA 6 Backlash - NewsBreak: Local News & Alerts",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcVdwOHE0bF9NQkU5N3ZVaVBKUy1oYk5zWFF6dGRTbjZxZTNNQjdjRHU0Mmp4Slk1SnFYWHFIX2RoNkJxU2I3Y0pXSEtaX0hlblhyVHA2Vm1iZ3hSaVBGVy1IM3o4aEF4c3dNNFRkOGkyQVYwTF91dVo2YzUxVkU4d2NfbUdfR3JoQUdrOTQ3bS1OaWxLRnIza1FVekxHSm9PNGF2NmxrT251NGx1MlJhWHpGVFItREJjZk8yRld5cFAzWDYxeksw?oc=5",
+        "source": "NewsBreak: Local News & Alerts",
+        "timestamp": 1796003134
+      },
+      {
+        "title": "Neowiz Signs New Publishing Partnership With Winterkeep Interactive - Bleeding Cool News",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdEJMZWpJRVB2ZWpJMDBydG5lOE0wdnphN3MxdmtpNUg2cnIyeVc2M1Bad3dkWGlmYkhpRC1VdTlOM0c3RXF4YWthSVFpMnNCeUtZcHFLS1M1LWxCNGVIQWJrQnFqTFMyMkRSWkg2clZXVU10NmNmSTM2YXpwUzc3X3VwSFd5dmxjQjd1MVRoUnFJYnlQTEpPa2xreVVkaUph?oc=5",
+        "source": "Bleeding Cool News",
+        "timestamp": 1796001128
+      },
+      {
+        "title": "AD and TXK Delta 18 Updates Available for EBS 12.2 - Oracle Blogs",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR0ctUzhuek9TSFJVWTAxRjFvT0xuNnpTR0hhdFhBQTU1dEJFNllFMC0zSWY4MDZLS2J5a2pYTWw2SjF4dDZyT1F1X1dzY0tfT0lBUWRSdXNseHJkNlpKa3k1b2VqR1UwNFhEbGZhT2RCV2Q5Mk4yTDFIMmZzRjJfbjdOSTJZc05vWGww?oc=5",
+        "source": "Oracle Blogs",
+        "timestamp": 1796000605
+      }
+    ]
   }
 }
